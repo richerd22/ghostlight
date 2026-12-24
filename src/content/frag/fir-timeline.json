@@ -1,0 +1,100 @@
+[
+ {
+  "date": "1794",
+  "label": "An iron curtain at Drury Lane",
+  "detail": "The new Theatre Royal opens in London with an iron safety curtain.",
+  "source_url": "https://www.theatrestrust.org.uk/resources/exploring-theatres/history-of-theatres/eighteenth-century-theatre",
+  "era": "Before gas"
+ },
+ {
+  "date": "1809",
+  "label": "Drury Lane burns anyway",
+  "detail": "The theater with the iron curtain is destroyed after 15 years.",
+  "source_url": "https://19.bbk.ac.uk/articles/10.16995/ntn.793/galley/1265/download/Acta%20Journal",
+  "era": "Before gas"
+ },
+ {
+  "date": "1811-12-26",
+  "label": "Richmond Theatre fire",
+  "detail": "A chandelier hoisted with its candles lit starts a fire that kills more than 70 people.",
+  "source_url": "https://encyclopediavirginia.org/entries/fire-richmond-theatre-1811/",
+  "era": "Before gas"
+ },
+ {
+  "date": "1845-05-25",
+  "label": "Fire at a theater in Canton",
+  "detail": "1,670 are usually said to have died. A newspaper that year gave 1,257.",
+  "source_url": "https://paperspast.natlib.govt.nz/newspapers/WI18451126.2.25",
+  "era": "Gas and limelight"
+ },
+ {
+  "date": "1876-12-05",
+  "label": "Brooklyn Theatre fire",
+  "detail": "A coroner's report lists 283 dead, most of them from the gallery.",
+  "source_url": "https://commonplace.online/article/tragedy-welfare-reform/?print=pdf",
+  "era": "Gas and limelight"
+ },
+ {
+  "date": "1881-12-08",
+  "label": "Ringtheater fire, Vienna",
+  "detail": "384 dead by the official count. Austria makes safety curtains compulsory.",
+  "source_url": "https://en.wikipedia.org/wiki/Ringtheater_fire",
+  "era": "Gas and limelight"
+ },
+ {
+  "date": "1887-09-05",
+  "label": "Theatre Royal, Exeter",
+  "detail": "186 people die in Britain's worst theater fire.",
+  "source_url": "https://en.wikipedia.org/wiki/Exeter_Theatre_Royal_fire",
+  "era": "Gas and limelight"
+ },
+ {
+  "date": "1892-08-13",
+  "label": "A panic bolt is patented",
+  "detail": "Robert Alexander Briggs is granted a UK patent for a door bolt with a horizontal bar.",
+  "source_url": "https://en.wikipedia.org/wiki/Crash_bar",
+  "era": "Electric"
+ },
+ {
+  "date": "1903-12-30",
+  "label": "Iroquois Theatre fire, Chicago",
+  "detail": "602 people die in a new theater billed as fireproof.",
+  "source_url": "https://www.wttw.com/node/16687",
+  "era": "Electric"
+ },
+ {
+  "date": "1907-03-09",
+  "label": "Nobody is guilty",
+  "detail": "A court in Danville, Illinois, directs a verdict for the Iroquois manager, Will J. Davis.",
+  "source_url": "https://cap-redacted-demo.lil.tools/ill-cir-ct-rep/2/html/0395-01.html",
+  "era": "Electric"
+ },
+ {
+  "date": "1908-03-25",
+  "label": "The iron works",
+  "detail": "A safety curtain helps save much of the auditorium when Drury Lane catches fire again.",
+  "source_url": "https://paperspast.natlib.govt.nz/newspapers/NZTIM19080413.2.87",
+  "era": "Electric"
+ },
+ {
+  "date": "1908-10",
+  "label": "Von Duprin's patents",
+  "detail": "Carl Prinzler and Henry DuPont file for an emergency exit latch.",
+  "source_url": "https://indyencyclopedia.org/panic-bar/",
+  "era": "Electric"
+ },
+ {
+  "date": "1992-05",
+  "label": "The 50-foot rule",
+  "detail": "A US code committee settles which stages need a fire curtain or its equivalent.",
+  "source_url": "https://theatreconsultants.org/?p=3803",
+  "era": "Now"
+ },
+ {
+  "date": "1998",
+  "label": "Art on the iron",
+  "detail": "The Vienna State Opera begins covering its safety curtain with a new work each season.",
+  "source_url": "https://orf.at/stories/3339191/",
+  "era": "Now"
+ }
+]

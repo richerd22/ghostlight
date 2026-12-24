@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Leave a seat empty for the ghost",
+  "kind": "Do",
+  "where": "London, Melbourne, Isle of Man",
+  "verdict": "Documented",
+  "detail": "The practice is real: the Princess in Melbourne does it on opening nights, and the Palace in London did until 2016. The ghosts are another matter.",
+  "source_url": "https://blogs.slv.vic.gov.au/such-was-life/federicis-ghost/"
+ },
+ {
+  "name": "Say hello to Olive",
+  "kind": "Say",
+  "where": "New Amsterdam Theatre, New York",
+  "verdict": "Documented",
+  "detail": "Staff greet photographs of Olive Thomas, hung at every entrance after the 1990s restoration.",
+  "source_url": "https://playbill.com/article/the-real-life-ghost-stories-behind-broadways-9-haunted-theatres"
+ },
+ {
+  "name": "Seeing the Man in Grey means a hit",
+  "kind": "Do",
+  "where": "Theatre Royal, Drury Lane, London",
+  "verdict": "Unknown",
+  "detail": "The archivist suspects the 1939 mass sighting was puffed up by a historian who was also the theater's advertising manager.",
+  "source_url": "https://huffingtonpost.co.uk/entry/nigel-planer-drury-lane-ghosts_b_4426092"
+ }
+]

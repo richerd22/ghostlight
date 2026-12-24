@@ -1,0 +1,73 @@
+# The Ghost Light: why theaters leave a light on, and everything else they're afraid of
+
+> A cited guide to theater superstition and safety: the ghost light, the Macbeth curse, break a leg, whistling backstage, haunted theaters, stage fires, the Iroquois Theatre and the safety curtain.
+
+An independent cited guide, 17,886 words, 291 sources, updated December 2026. Not affiliated with any theater, company or union. General information, not safety or legal advice: https://ghostlight.cold.fyi/about/
+
+## Sections
+- [Why do theaters leave a light on?](https://ghostlight.cold.fyi/ghostlight/): The ghost light is a bare bulb on a stand, left burning on an empty stage so that the first person in does not walk into the orchestra pit. The usual story says it began with gaslight, and nobody has pinned that to a particular theater or year. No published law or union rule demanding one has turned up either, though plenty of people are sure there is one. In 2020, when theaters shut around the world, the bulb became a promise to come back.
+- [Why can't you say Macbeth in a theater?](https://ghostlight.cold.fyi/macbeth/): Actors avoid saying the title inside a theater because it is supposed to bring disaster on the show, so they call it the Scottish play. The usual origin story, a boy actor who died at the first performance in 1606, was made up by a London critic in 1898. The rule itself seems to be older than the joke: it turns up in a New York short story copyrighted the year before. Some of the accidents blamed on the play are real, and so were the deaths outside a New York theater in 1849, but those had another cause.
+- [Why do actors say "break a leg"?](https://ghostlight.cold.fyi/luck/): Wishing an actor good luck is thought to bring the opposite, so theater people wish for something awful. "Break a leg" is younger than it sounds: a 1921 essay has the idea, and the first clear theatrical example is from 1948. It may come from a German phrase, and it has nothing to do with John Wilkes Booth. Dancers say the French word for shit, opera singers pretend to spit, and Australians say something about chickens.
+- [What should you never do in a theater?](https://ghostlight.cold.fyi/rules/): Don't whistle, don't bring peacock feathers, and don't say the last line of the play before opening night. The wrong costume color depends on the country: green in France, yellow in Spain, purple in Italy. The best-known explanation, that stagehands were sailors who took their cues by whistle, has been challenged by a rigger who went looking for the sailors. Chinese and Japanese theaters have rules of their own, and some of those come with a full ritual.
+- [Who haunts the theater?](https://ghostlight.cold.fyi/ghosts/): Most famous theater ghosts are attached to somebody real, and the person is usually far better documented than the haunting. William Terriss was stabbed at a stage door in 1897, Olive Thomas was poisoned in Paris in 1920, and a baritone in Melbourne died minutes after leaving the stage through a trapdoor. The best known ghost of all, Drury Lane's Man in Grey, has no name, and his loudest champion was the theater's own publicity man. Theaters save seats for their ghosts, until the seats can be sold.
+- [How did they light a stage before electricity?](https://ghostlight.cold.fyi/gaslight/): With fire, in a room full of cloth. Indoor theaters burned candles and oil, then gas from the early 1800s, then a lump of quicklime heated until it glowed white. All of it meant open flame near performers dressed in gauze, and some of them died. The Savoy in London went electric in October 1881, although its stage stayed on gas until three days after Christmas. The old lamps survive as a figure of speech.
+- [Why did theaters keep burning down?](https://ghostlight.cold.fyi/fires/): For most of the 19th century a theater was a wooden warehouse full of painted cloth, lit by open flame, with people sitting in it. One count puts the number destroyed at 516 by 1877. Most burned while empty, which is why the death tolls are lower than they could have been and still terrible. The investigators kept finding the same handful of faults, and the rules usually arrived a disaster late.
+- [The Iroquois Theatre fire](https://ghostlight.cold.fyi/iroquois/): On December 30, 1903, a stage light set fire to a curtain at a five-week-old Chicago theater that had been billed as absolutely fireproof. The safety curtain jammed on the way down, the roof vents were fastened shut, and many of the exits were locked, hidden or fake. The usual count is 602 dead, most of them in the audience. Nobody was punished, and the panic bar story that grew out of it is partly true.
+- [What is the safety curtain for?](https://ghostlight.cold.fyi/curtain/): The safety curtain is a fireproof wall that hides above the stage and drops when something goes wrong. It buys the audience time to leave. London had an iron one in 1794, and showed it off by flooding the stage behind it and sending a man out in a boat. Many countries still require one on big stages, many British theaters have to lower it at every show, and in Vienna it has become an art gallery.
+- [What's over your head, and under your feet?](https://ghostlight.cold.fyi/rigging/): Scenery, lamps and pipe hang over a working stage, held up by rope and sandbags in the old houses and by steel and stacked weights in the newer ones. The story that sailors invented it all has been challenged by a rigger who went looking for the evidence. Underneath are the trapdoors, one of which was dangerous enough for a union to ban. Performers and crew still get hurt, and the rules are written by a trade body and enforced by regulators, usually after the fact.
+- [Half hour, please](https://ghostlight.cold.fyi/calls/): Backstage runs on a countdown, a set of standard shouts and a lot of tape. In Britain the half-hour call comes 35 minutes before the show, which confuses everyone once. The lights in the wings are often blue, the green room usually isn't green, and nobody can prove why it was called that. Most of the ritual exists because people are moving heavy things in the dark near a large hole.
+- [When a theater goes dark](https://ghostlight.cold.fyi/dark/): A theater is dark when there is no show in it, whether that is a Monday or a year and a half. Broadway and the West End also dim their outside lights on purpose when somebody important dies, and the question of who counts has caused several public rows. Wars, strikes and a virus have all shut theaters for longer. New York's stayed open through the 1918 flu, and in 2020 they closed for almost 18 months.
+
+## Tools and data
+- Theater superstitions around the world, and which ones hold up: https://ghostlight.cold.fyi/superstitions/ (data https://ghostlight.cold.fyi/superstitions.json)
+- Theater and nightclub fires, 1613 to now: https://ghostlight.cold.fyi/stage-fires/ (data https://ghostlight.cold.fyi/fires.json)
+- Haunted theaters and who is said to haunt them: https://ghostlight.cold.fyi/theater-ghosts/ (data https://ghostlight.cold.fyi/ghosts.json)
+- https://ghostlight.cold.fyi/sections.json, https://ghostlight.cold.fyi/sources.json, https://ghostlight.cold.fyi/timeline.json
+- Everything on one page: https://ghostlight.cold.fyi/all/
+
+## Sister guides
+- https://animatronic.cold.fyi/ - The Animatronic: who built the robots and why they stopped
+- https://organ.cold.fyi/ - The Organ: who plays the music at a ballgame
+- https://announcer.cold.fyi/ - The Announcer: the voices of trains, airports and clocks
+- https://ringtone.cold.fyi/ - The Ringtone: how a phone got its noise
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://click.cold.fyi/ - The Click: how music, film and shows keep time
+- https://horn.cold.fyi/ - The Horn: how horns work and what they mean
+- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

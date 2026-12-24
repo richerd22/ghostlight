@@ -1,0 +1,523 @@
+[
+ {
+  "name": "Saying Macbeth",
+  "year": 1897,
+  "kind": "Say",
+  "where": "English-speaking theater",
+  "verdict": "Documented",
+  "detail": "Actors do avoid it. A New York story copyrighted in 1897 already called quoting the play unlucky.",
+  "source_url": "https://www.gutenberg.org/files/38918/38918-h/38918-h.htm"
+ },
+ {
+  "name": "Saying the last line at rehearsal",
+  "year": 1897,
+  "kind": "Never",
+  "where": "English-speaking theater",
+  "verdict": "Documented",
+  "detail": "In Brander Matthews's story of a rehearsal, copyrighted in 1897, the star says only \"Tag!\" in place of the closing speech.",
+  "source_url": "https://www.gutenberg.org/files/38918/38918-h/38918-h.htm"
+ },
+ {
+  "name": "Opening an umbrella on stage",
+  "year": 1897,
+  "kind": "Never",
+  "where": "New York and London",
+  "verdict": "Documented",
+  "detail": "On a list of unlucky acts in a Brander Matthews story copyrighted in 1897. The producer Charles B. Cochran said in 1928 that it was never permitted.",
+  "source_url": "https://www.gutenberg.org/files/38918/38918-h/38918-h.htm"
+ },
+ {
+  "name": "The boy who died playing Lady Macbeth",
+  "year": 1898,
+  "kind": "Say",
+  "where": "English-speaking theater",
+  "verdict": "Invented",
+  "detail": "The usual origin of the Macbeth ban. Max Beerbohm made up Hal Berridge in a review and credited the story to John Aubrey.",
+  "source_url": "https://wordhistories.net/2018/08/21/scottish-play-macbeth/"
+ },
+ {
+  "name": "Hals- und Beinbruch",
+  "year": 1902,
+  "kind": "Say",
+  "where": "Germany",
+  "verdict": "Documented",
+  "detail": "Neck and leg break. Hunters' slang by 1902 and in theaters by 1913.",
+  "source_url": "https://www.wordorigins.org/big-list-entries/break-a-leg"
+ },
+ {
+  "name": "Quoting the witches",
+  "year": 1906,
+  "kind": "Say",
+  "where": "United States",
+  "verdict": "Documented",
+  "detail": "A New York magazine reported that the witches' song was believed to cast evil spells.",
+  "source_url": "https://wordhistories.net/2018/08/21/scottish-play-macbeth/"
+ },
+ {
+  "name": "Wishing good luck",
+  "year": 1921,
+  "kind": "Say",
+  "where": "Britain and Ireland",
+  "verdict": "Documented",
+  "detail": "Robert Wilson Lynd described the backfiring wish, using a racetrack example.",
+  "source_url": "https://www.wordorigins.org/big-list-entries/break-a-leg"
+ },
+ {
+  "name": "Never wish a French star luck",
+  "year": 1928,
+  "kind": "Say",
+  "where": "France",
+  "verdict": "Documented",
+  "detail": "Charles B. Cochran wrote that people avoided the words with Alice Delysia on first nights.",
+  "source_url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/SUNAK19281110.2.166"
+ },
+ {
+  "name": "Whistling",
+  "year": 1928,
+  "kind": "Never",
+  "where": "English-speaking theater",
+  "verdict": "Documented",
+  "detail": "In 1928 the ban covered the dressing room, and the cure was to go out and turn around three times.",
+  "source_url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/SUNAK19281110.2.166"
+ },
+ {
+  "name": "Peacock feathers",
+  "year": 1928,
+  "kind": "Bring",
+  "where": "English-speaking theater",
+  "verdict": "Documented",
+  "detail": "The eye was read as the evil eye. A 1928 newspaper has performers blaming a costume's plumes for a bad season.",
+  "source_url": "https://paperspast.natlib.govt.nz/newspapers/SUNAK19280707.2.67"
+ },
+ {
+  "name": "Breaking a mirror",
+  "year": 1928,
+  "kind": "Never",
+  "where": "Britain",
+  "verdict": "Documented",
+  "detail": "Certain bad luck, according to Charles B. Cochran.",
+  "source_url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/SUNAK19281110.2.166"
+ },
+ {
+  "name": "Breaking a tumbler",
+  "year": 1928,
+  "kind": "Do",
+  "where": "Britain",
+  "verdict": "Documented",
+  "detail": "Very lucky, provided it was an accident.",
+  "source_url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/SUNAK19281110.2.166"
+ },
+ {
+  "name": "Opening on a Friday",
+  "year": 1928,
+  "kind": "Never",
+  "where": "Britain",
+  "verdict": "Documented",
+  "detail": "Cochran reported the belief and disagreed. He thought Friday was close to the best night of the week.",
+  "source_url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/SUNAK19281110.2.166"
+ },
+ {
+  "name": "Titles with golden or Rome",
+  "year": 1928,
+  "kind": "Never",
+  "where": "Britain",
+  "verdict": "Documented",
+  "detail": "Cochran connected Rome with two shows that failed.",
+  "source_url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/SUNAK19281110.2.166"
+ },
+ {
+  "name": "Plays about the circus",
+  "year": 1928,
+  "kind": "Never",
+  "where": "Britain",
+  "verdict": "Documented",
+  "detail": "Cochran said they had no luck with audiences.",
+  "source_url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/SUNAK19281110.2.166"
+ },
+ {
+  "name": "Black cats",
+  "year": 1928,
+  "kind": "Bring",
+  "where": "Russia",
+  "verdict": "Documented",
+  "detail": "Cochran wrote that Chaliapin would walk out if he saw the Albert Hall's black cat.",
+  "source_url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/SUNAK19281110.2.166"
+ },
+ {
+  "name": "Break a leg",
+  "year": 1948,
+  "kind": "Say",
+  "where": "United States",
+  "verdict": "Plausible",
+  "detail": "Possibly from the German Hals- und Beinbruch. 1948 is the first clear theatrical use found by Wordorigins.",
+  "source_url": "https://www.wordorigins.org/big-list-entries/break-a-leg"
+ },
+ {
+  "name": "Leave a seat empty for the ghost",
+  "kind": "Do",
+  "where": "London, Melbourne, Isle of Man",
+  "verdict": "Documented",
+  "detail": "The practice is real: the Princess in Melbourne does it on opening nights, and the Palace in London did until 2016. The ghosts are another matter.",
+  "source_url": "https://blogs.slv.vic.gov.au/such-was-life/federicis-ghost/"
+ },
+ {
+  "name": "Say hello to Olive",
+  "kind": "Say",
+  "where": "New Amsterdam Theatre, New York",
+  "verdict": "Documented",
+  "detail": "Staff greet photographs of Olive Thomas, hung at every entrance after the 1990s restoration.",
+  "source_url": "https://playbill.com/article/the-real-life-ghost-stories-behind-broadways-9-haunted-theatres"
+ },
+ {
+  "name": "Seeing the Man in Grey means a hit",
+  "kind": "Do",
+  "where": "Theatre Royal, Drury Lane, London",
+  "verdict": "Unknown",
+  "detail": "The archivist suspects the 1939 mass sighting was puffed up by a historian who was also the theater's advertising manager.",
+  "source_url": "https://huffingtonpost.co.uk/entry/nigel-planer-drury-lane-ghosts_b_4426092"
+ },
+ {
+  "name": "Leave a ghost light burning",
+  "kind": "Do",
+  "where": "Theaters in the US, Canada, Britain, Australia and elsewhere",
+  "verdict": "Documented",
+  "detail": "The practice is real and does a safety job. The gas-pressure origin is repeated without a theater or a date.",
+  "source_url": "https://www.backstage.com/magazine/article/why-theaters-keep-a-ghost-light-78277/"
+ },
+ {
+  "name": "The ghosts need a light to perform by",
+  "kind": "Do",
+  "where": "Britain and the US",
+  "verdict": "Unknown",
+  "detail": "One of several reasons given for the ghost light. Others say it keeps ghosts away.",
+  "source_url": "https://www.history.co.uk/article/5-theatrical-traditions-and-where-they-come-from"
+ },
+ {
+  "name": "One dark night a week for the ghosts",
+  "kind": "Do",
+  "where": "Theaters generally",
+  "verdict": "Unknown",
+  "detail": "Offered as the reason for the weekly closing. No dated origin found.",
+  "source_url": "https://en.wikipedia.org/wiki/Ghost_light_(theatre)"
+ },
+ {
+  "name": "Turn three times, spit and knock",
+  "kind": "Do",
+  "where": "English-speaking theater",
+  "verdict": "Documented",
+  "detail": "The standard cure for saying Macbeth. The turning and going outside were given as the cure for whistling in 1928.",
+  "source_url": "https://www.folger.edu/blogs/shakespeare-and-beyond/macbeth-curse-scottish-play"
+ },
+ {
+  "name": "Merde",
+  "kind": "Say",
+  "where": "France, and ballet worldwide",
+  "verdict": "Plausible",
+  "detail": "Shit. Said to refer to the horse droppings outside a full theater in the days of carriages.",
+  "source_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/theater/articles/355267-theatre-superstitions-why-are-green-and-ropes-avoided"
+ },
+ {
+  "name": "Mucha mierda",
+  "kind": "Say",
+  "where": "Spanish-speaking theater",
+  "verdict": "Plausible",
+  "detail": "Lots of shit, explained by the carriages that brought the audience.",
+  "source_url": "https://www.elcolombiano.com/generacion/edicion-del-mes/supersticiones-en-el-teatro-CL18757432"
+ },
+ {
+  "name": "Muita merda",
+  "kind": "Say",
+  "where": "Portuguese-speaking theater",
+  "verdict": "Plausible",
+  "detail": "The Portuguese version of the same wish, with the same horses.",
+  "source_url": "https://en.wikipedia.org/wiki/Break_a_leg"
+ },
+ {
+  "name": "Toi toi toi",
+  "kind": "Say",
+  "where": "Germany, Austria and Switzerland",
+  "verdict": "Plausible",
+  "detail": "Probably three spits to drive off evil. OperaVision dates the phrase to the 19th century.",
+  "source_url": "https://operavision.eu/feature/superstitions-and-curious-customs-opera"
+ },
+ {
+  "name": "Saying thank you for toi toi toi",
+  "kind": "Never",
+  "where": "German-speaking opera",
+  "verdict": "Documented",
+  "detail": "Thanks cancel the luck. Remedies include turning three times or reciting Puck's last speech.",
+  "source_url": "https://operavision.eu/feature/superstitions-and-curious-customs-opera"
+ },
+ {
+  "name": "In bocca al lupo",
+  "kind": "Say",
+  "where": "Italy",
+  "verdict": "Plausible",
+  "detail": "Into the wolf's mouth. The usual origin is a wish among hunters.",
+  "source_url": "https://libreriamo.it/lingua-italiana/perche-si-dice-in-bocca-al-lupo"
+ },
+ {
+  "name": "In culo alla balena",
+  "kind": "Say",
+  "where": "Italy",
+  "verdict": "Documented",
+  "detail": "The rude alternative, involving the back end of a whale.",
+  "source_url": "https://www.geopop.it/perche-si-dice-in-culo-alla-balena-origine-e-significato-dellespressione-per-augurare-buona-fortuna/"
+ },
+ {
+  "name": "Chookas",
+  "kind": "Say",
+  "where": "Australia and New Zealand",
+  "verdict": "Plausible",
+  "detail": "Said to promise a chicken dinner after a full house. In use since at least the 1950s, according to Theatrehaus.",
+  "source_url": "https://www.theatrehaus.com/2024/03/chookas-origin-stories-fact-or-fiction"
+ },
+ {
+  "name": "Whistling sailors on the ropes",
+  "kind": "Never",
+  "where": "English-speaking theater",
+  "verdict": "Unknown",
+  "detail": "The usual reason for the whistling ban. Rick Boychuk calls the sailor stagehand a myth.",
+  "source_url": "https://www.stolaf.edu/nbs/NBS_Dec_14/Article1/Article1.html"
+ },
+ {
+  "name": "Whistling and leaking gas",
+  "kind": "Never",
+  "where": "United States",
+  "verdict": "Unknown",
+  "detail": "A second reason for the ban: a whistle could hide the sound of an unlit gas jet. Collected as oral folklore.",
+  "source_url": "https://folklore.usc.edu/?p=9761"
+ },
+ {
+  "name": "Saying corde (rope)",
+  "kind": "Say",
+  "where": "France",
+  "verdict": "Plausible",
+  "detail": "The Comédie-Française traces the taboo to sailors, for whom the word meant the hangman's rope.",
+  "source_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/theater/articles/355267-theatre-superstitions-why-are-green-and-ropes-avoided"
+ },
+ {
+  "name": "Green costumes",
+  "kind": "Wear",
+  "where": "France",
+  "verdict": "Unknown",
+  "detail": "Blamed on toxic dye or on Molière's last costume. The Comédie-Française leaves the question open.",
+  "source_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/theater/articles/355267-theatre-superstitions-why-are-green-and-ropes-avoided"
+ },
+ {
+  "name": "Yellow costumes",
+  "kind": "Wear",
+  "where": "Spain",
+  "verdict": "Unknown",
+  "detail": "Blamed on the yellow inside of the bullfighter's cape.",
+  "source_url": "https://operavision.eu/feature/superstitions-and-curious-customs-opera"
+ },
+ {
+  "name": "Yellow, the devil's color",
+  "kind": "Wear",
+  "where": "Britain and Canada",
+  "verdict": "Unknown",
+  "detail": "Said to have been worn by the devil in medieval religious plays.",
+  "source_url": "https://atgtickets.com/blog/superstition-in-theatre"
+ },
+ {
+  "name": "Purple",
+  "kind": "Wear",
+  "where": "Italy",
+  "verdict": "Plausible",
+  "detail": "The color of Lent, when the church closed the theaters. It is also linked with funerals.",
+  "source_url": "https://operavision.eu/feature/superstitions-and-curious-customs-opera"
+ },
+ {
+  "name": "Blue without silver",
+  "kind": "Wear",
+  "where": "No one country",
+  "verdict": "Unknown",
+  "detail": "Blue dye was expensive, and real silver on the costume proved the company could pay for it.",
+  "source_url": "https://operavision.eu/feature/superstitions-and-curious-customs-opera"
+ },
+ {
+  "name": "Mirrors on stage",
+  "kind": "Bring",
+  "where": "Britain and United States",
+  "verdict": "Plausible",
+  "detail": "They throw light in the wrong direction and show things the audience shouldn't see.",
+  "source_url": "https://www.rsc.org.uk/shakespeares-life-and-times/performing-shakespeare-in-the-17th-century/theatrical-superstitions"
+ },
+ {
+  "name": "Real money and jewelry",
+  "kind": "Bring",
+  "where": "Britain and United States",
+  "verdict": "Unknown",
+  "detail": "Possibly banned so as not to tempt poor actors or the audience.",
+  "source_url": "https://www.rsc.org.uk/shakespeares-life-and-times/performing-shakespeare-in-the-17th-century/theatrical-superstitions"
+ },
+ {
+  "name": "Real flowers on stage",
+  "kind": "Bring",
+  "where": "United States",
+  "verdict": "Documented",
+  "detail": "On Steppenwolf Theatre's list of things never to use.",
+  "source_url": "https://steppenwolf.org/articles/theatre-superstitions"
+ },
+ {
+  "name": "Flowers before the show",
+  "kind": "Bring",
+  "where": "Britain",
+  "verdict": "Documented",
+  "detail": "Older actors want them after the curtain call, never before.",
+  "source_url": "https://capitaltheatres.com/about/stories/top-10-theatre-superstitions"
+ },
+ {
+  "name": "Three lit candles",
+  "kind": "Never",
+  "where": "English-speaking theater",
+  "verdict": "Plausible",
+  "detail": "Never light three at once. The RSC suspects a real fear of fire.",
+  "source_url": "https://www.rsc.org.uk/shakespeares-life-and-times/performing-shakespeare-in-the-17th-century/theatrical-superstitions"
+ },
+ {
+  "name": "Bad dress rehearsal, good opening",
+  "kind": "Do",
+  "where": "English-speaking theater",
+  "verdict": "Unknown",
+  "detail": "The RSC finds no religious or cultural root for the saying.",
+  "source_url": "https://www.rsc.org.uk/shakespeares-life-and-times/performing-shakespeare-in-the-17th-century/theatrical-superstitions"
+ },
+ {
+  "name": "Leaving the dressing room left foot first",
+  "kind": "Do",
+  "where": "Britain",
+  "verdict": "Unknown",
+  "detail": "Left is the lucky foot for actors. The RSC suggests a link with sailors, without insisting on it.",
+  "source_url": "https://www.rsc.org.uk/shakespeares-life-and-times/performing-shakespeare-in-the-17th-century/theatrical-superstitions"
+ },
+ {
+  "name": "Knitting in the wings",
+  "kind": "Never",
+  "where": "Britain",
+  "verdict": "Unknown",
+  "detail": "On Sky History's list of things never to do.",
+  "source_url": "https://www.history.co.uk/article/5-theatrical-traditions-and-where-they-come-from"
+ },
+ {
+  "name": "New make-up on opening night",
+  "kind": "Wear",
+  "where": "Britain",
+  "verdict": "Unknown",
+  "detail": "Another item on Sky History's list, with no reason given.",
+  "source_url": "https://www.history.co.uk/article/5-theatrical-traditions-and-where-they-come-from"
+ },
+ {
+  "name": "A resident theater cat",
+  "kind": "Bring",
+  "where": "Britain",
+  "verdict": "Documented",
+  "detail": "Hired for the mice and kept for luck. Beerbohm lived at the Gielgud until 1995.",
+  "source_url": "https://en.wikipedia.org/wiki/Beerbohm_(cat)"
+ },
+ {
+  "name": "Thespis's day",
+  "kind": "Never",
+  "where": "English-speaking theater",
+  "verdict": "Unknown",
+  "detail": "Mischief on November 23 is blamed on the first actor, said to have performed on that date in 534 BC.",
+  "source_url": "https://atgtickets.com/blog/superstition-in-theatre"
+ },
+ {
+  "name": "Script under the pillow",
+  "kind": "Do",
+  "where": "United States",
+  "verdict": "Documented",
+  "detail": "Said to help you learn your lines. Backstage points out that science disagrees.",
+  "source_url": "https://www.backstage.com/news/9-serious-theatrical-superstitions"
+ },
+ {
+  "name": "Performing La forza del destino",
+  "kind": "Never",
+  "where": "Opera houses",
+  "verdict": "Documented",
+  "detail": "Verdi's opera is called cursed. Leonard Warren died during a performance at the Met in 1960.",
+  "source_url": "https://operavision.eu/feature/superstitions-and-curious-customs-opera"
+ },
+ {
+  "name": "Visiting Oiwa's shrine",
+  "kind": "Do",
+  "where": "Japan",
+  "verdict": "Documented",
+  "detail": "Casts of Yotsuya Kaidan pray for a safe run. The actor playing Iemon stays away.",
+  "source_url": "https://yokai.jp/en/place/oiwa-inari-tamiya"
+ },
+ {
+  "name": "Rites for Kohada Koheiji",
+  "kind": "Do",
+  "where": "Japan",
+  "verdict": "Documented",
+  "detail": "Purification rites were held to protect productions about this murdered actor's ghost.",
+  "source_url": "https://uncannyjapan.com/?p=6023"
+ },
+ {
+  "name": "Offering to the White Tiger",
+  "kind": "Do",
+  "where": "Hong Kong",
+  "verdict": "Documented",
+  "detail": "A silent rite in Cantonese opera. Fires and deaths were blamed on getting it wrong.",
+  "source_url": "https://hkintexts.histsyn.com/page/212251"
+ },
+ {
+  "name": "Steamed buns before a show",
+  "kind": "Never",
+  "where": "Malaysia",
+  "verdict": "Documented",
+  "detail": "Cantonese opera performers avoid them. Audiences once threw them at bad shows.",
+  "source_url": "https://www.thestar.com.my/lifestyle/features/2014/08/23/taboos-aplenty/"
+ },
+ {
+  "name": "Kicking the costume trunks",
+  "kind": "Never",
+  "where": "Malaysia",
+  "verdict": "Documented",
+  "detail": "A Cantonese opera taboo, along with sitting in someone else's dressing-table seat.",
+  "source_url": "https://www.thestar.com.my/lifestyle/features/2014/08/23/taboos-aplenty/"
+ },
+ {
+  "name": "Killing anything before a show",
+  "kind": "Never",
+  "where": "Malaysia",
+  "verdict": "Documented",
+  "detail": "Insects included. Touring troupes even avoided pulling grass.",
+  "source_url": "https://www.thestar.com.my/lifestyle/features/2014/08/23/taboos-aplenty/"
+ },
+ {
+  "name": "Writing with an open mouth",
+  "kind": "Do",
+  "where": "Malaysia",
+  "verdict": "Documented",
+  "detail": "The character for auspicious is drawn with its mouth left open so that singers keep their voices.",
+  "source_url": "https://www.thestar.com.my/lifestyle/features/2014/08/23/taboos-aplenty/"
+ },
+ {
+  "name": "The words meng and keng",
+  "kind": "Say",
+  "where": "China",
+  "verdict": "Documented",
+  "detail": "Singled out in an account of words avoided backstage in Chinese opera.",
+  "source_url": "https://theatreroomasia.com/tag/yu-meng"
+ },
+ {
+  "name": "Apologizing to puppets",
+  "kind": "Do",
+  "where": "Ukraine",
+  "verdict": "Documented",
+  "detail": "One of seven actors' superstitions listed by the Ukrainian channel 24.",
+  "source_url": "https://24tv.ua/trends24/zaboboni-teatri-yaki-prikmeti-viryat-aktori_n2796752/amp"
+ },
+ {
+  "name": "Looking for nails",
+  "kind": "Do",
+  "where": "Ukraine",
+  "verdict": "Documented",
+  "detail": "Another of the seven from the Ukrainian channel 24.",
+  "source_url": "https://24tv.ua/trends24/zaboboni-teatri-yaki-prikmeti-viryat-aktori_n2796752/amp"
+ }
+]

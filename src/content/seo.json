@@ -1,0 +1,14 @@
+{"title":"The Ghost Light: why theaters leave a light on, and everything else they're afraid of",
+"description":"A cited guide to theater superstition and safety: the ghost light, the Macbeth curse, break a leg, whistling backstage, haunted theaters, stage fires, the Iroquois Theatre and the safety curtain.",
+"paths":[
+{"who":"Has a superstitious friend","title":"The rules","blurb":"What you can't say, wear or whistle, and who made it up.","slugs":["macbeth","luck","rules"]},
+{"who":"Works backstage","title":"The job","blurb":"Ropes, traps, calls and moving around in the dark.","slugs":["rigging","calls","curtain"]},
+{"who":"Reads disaster reports","title":"The fires","blurb":"What burned, who was blamed and what changed.","slugs":["gaslight","fires","iroquois"]},
+{"who":"Heard a noise","title":"The empty house","blurb":"The bulb, the ghosts and the nights with no show.","slugs":["ghostlight","ghosts","dark"]}],
+"faq":[
+{"q":"Why do theaters leave a light on?","a":"So nobody walks off the stage in the dark. It is called a ghost light, and the ghost and gas stories about it are poorly documented."},
+{"q":"Why can't you say Macbeth in a theater?","a":"It is supposed to bring disaster on the show. The rule turns up in a story copyrighted in 1897. The story about a boy actor dying in 1606 was invented by Max Beerbohm in 1898."},
+{"q":"Why do actors say break a leg?","a":"Because wishing good luck is thought to bring bad. The first clear theatrical example is from 1948, and it may come from a German phrase."},
+{"q":"Why is it bad luck to whistle in a theater?","a":"The usual story is that sailors working the ropes took whistles as cues. A rigging historian calls the sailor stagehand a myth, and early warnings only mention the dressing room."},
+{"q":"What was the deadliest theater fire in the United States?","a":"The Iroquois Theatre in Chicago on December 30, 1903. The usual count is 602 dead."},
+{"q":"What is a safety curtain?","a":"A fireproof barrier that drops to close off the stage from the audience. Drury Lane in London had an iron one in 1794."}]}

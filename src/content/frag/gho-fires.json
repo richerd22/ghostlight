@@ -1,0 +1,29 @@
+[
+ {
+  "name": "Clara Webster at Drury Lane",
+  "year": "1844",
+  "place": "London, England",
+  "deaths": "1",
+  "kind": "Gas",
+  "detail": "A dancer's skirts caught on an open gas jet during The Revolt of the Harem. She died three days later.",
+  "source_url": "https://api.vam.ac.uk/v2/object/O102669"
+ },
+ {
+  "name": "The Gale sisters and others",
+  "year": "1861",
+  "place": "Philadelphia, United States",
+  "deaths": "about 8",
+  "kind": "Unknown",
+  "detail": "One dancer's costume caught fire and others ran to help. The count is the Public Domain Review's.",
+  "source_url": "https://publicdomainreview.org/collection/fire-tests-with-textiles"
+ },
+ {
+  "name": "Emma Livry at the Paris Opera",
+  "year": "1862",
+  "place": "Paris, France",
+  "deaths": "1",
+  "kind": "Gas",
+  "detail": "Her costume caught on a gaslight in rehearsal on November 15. She died on July 26, 1863.",
+  "source_url": "https://en.wikipedia.org/wiki/Emma_Livry"
+ }
+]

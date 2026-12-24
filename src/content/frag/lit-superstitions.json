@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Leave a ghost light burning",
+  "kind": "Do",
+  "where": "Theaters in the US, Canada, Britain, Australia and elsewhere",
+  "verdict": "Documented",
+  "detail": "The practice is real and does a safety job. The gas-pressure origin is repeated without a theater or a date.",
+  "source_url": "https://www.backstage.com/magazine/article/why-theaters-keep-a-ghost-light-78277/"
+ },
+ {
+  "name": "The ghosts need a light to perform by",
+  "kind": "Do",
+  "where": "Britain and the US",
+  "verdict": "Unknown",
+  "detail": "One of several reasons given for the ghost light. Others say it keeps ghosts away.",
+  "source_url": "https://www.history.co.uk/article/5-theatrical-traditions-and-where-they-come-from"
+ },
+ {
+  "name": "One dark night a week for the ghosts",
+  "kind": "Do",
+  "where": "Theaters generally",
+  "verdict": "Unknown",
+  "detail": "Offered as the reason for the weekly closing. No dated origin found.",
+  "source_url": "https://en.wikipedia.org/wiki/Ghost_light_(theatre)"
+ }
+]

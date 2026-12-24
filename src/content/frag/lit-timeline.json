@@ -1,0 +1,100 @@
+[
+ {
+  "date": "1592",
+  "label": "Plague shuts London's playhouses",
+  "detail": "They stay closed until 1594.",
+  "source_url": "https://www.londontheatredirect.com/news/west-end-theatre-through-the-ages-from-the-plague-to-covid-19/amp",
+  "era": "Before gas"
+ },
+ {
+  "date": "1642",
+  "label": "The Puritans close the theaters",
+  "detail": "London's playhouses are shut down.",
+  "source_url": "https://www.londontheatredirect.com/news/west-end-theatre-through-the-ages-from-the-plague-to-covid-19/amp",
+  "era": "Before gas"
+ },
+ {
+  "date": "1662",
+  "label": "Green baize for the Cockpit",
+  "detail": "A warrant orders 110 yards of it for an upper dressing room, one possible root of \"green room.\"",
+  "source_url": "https://www.pepysdiary.com/encyclopedia/10481/",
+  "era": "Before gas"
+ },
+ {
+  "date": "1678",
+  "label": "A green room behind the scenes",
+  "detail": "Thomas Shadwell mentions one in A True Widow.",
+  "source_url": "https://www.worldwidewords.org/indexes/qa-gre2.html",
+  "era": "Before gas"
+ },
+ {
+  "date": "1849",
+  "label": "\"Ghost light\" in print",
+  "detail": "The Oxford English Dictionary's earliest evidence for the phrase. Its public page does not say what it described.",
+  "source_url": "https://www.oed.com/dictionary/ghost-light_n",
+  "era": "Gas and limelight"
+ },
+ {
+  "date": "1918",
+  "label": "New York theaters stay open through the flu",
+  "detail": "Royal Copeland staggers curtain times from 8:00 to 9:00.",
+  "source_url": "https://www.nytimes.com/2020/07/14/theater/spanish-flu-1918-new-york-theater.html",
+  "era": "Electric"
+ },
+ {
+  "date": "1919-08-07",
+  "label": "Broadway actors strike",
+  "detail": "37 shows close and 16 are kept from opening over about a month.",
+  "source_url": "https://www.broadwaynews.com/the-history-of-broadway-shutdowns/",
+  "era": "Electric"
+ },
+ {
+  "date": "1939-09-04",
+  "label": "London theaters ordered shut",
+  "detail": "The outbreak of war closes them for about two weeks.",
+  "source_url": "https://blitzwalkers.blogspot.com/2011/03",
+  "era": "Electric"
+ },
+ {
+  "date": "1952",
+  "label": "Broadway dims for Gertrude Lawrence",
+  "detail": "The first of three such tributes up to 1977, by the count in the book Show Time.",
+  "source_url": "https://playbill.com/article/ask-playbillcom-the-dimming-of-broadways-lights-com-171662",
+  "era": "Electric"
+ },
+ {
+  "date": "1975-09-18",
+  "label": "Broadway musicians strike",
+  "detail": "It lasts 25 days.",
+  "source_url": "https://www.mentalfloss.com/entertainment/theater/broadway-shutdowns-through-history",
+  "era": "Electric"
+ },
+ {
+  "date": "2007-11-10",
+  "label": "Broadway stagehands strike",
+  "detail": "27 shows are shut.",
+  "source_url": "https://www.npr.org/2007/11/14/16303154/q-a-the-backstage-story-on-the-broadway-strike",
+  "era": "Now"
+ },
+ {
+  "date": "2020-03-12",
+  "label": "Broadway goes dark",
+  "detail": "The shutdown is announced as 32 days.",
+  "source_url": "https://www.history.com/this-day-in-history/march-12/broadway-goes-dark-covid19-pandemic",
+  "era": "Now"
+ },
+ {
+  "date": "2020-03-16",
+  "label": "The West End closes",
+  "detail": "Every show stops.",
+  "source_url": "https://www.timeout.com/london/news/when-are-londons-big-musicals-and-theatre-shows-returning-in-2021-122420",
+  "era": "Now"
+ },
+ {
+  "date": "2021-09-14",
+  "label": "Hamilton, Wicked and The Lion King return",
+  "detail": "New York audiences must be vaccinated and masked.",
+  "source_url": "https://www.npr.org/2021/09/14/1037194157/3-big-broadway-shows-reopen-with-covid-rules",
+  "era": "Now"
+ }
+]

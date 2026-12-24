@@ -1,0 +1,100 @@
+[
+ {
+  "date": "1618",
+  "label": "The Teatro Farnese",
+  "detail": "Rick Boychuk's starting point for modern stage practice, as the first theater with a proscenium arch.",
+  "source_url": "https://www.stolaf.edu/nbs/NBS_Dec_14/Article1/Article1.html",
+  "era": "Before gas"
+ },
+ {
+  "date": "1820",
+  "label": "The vampire trap",
+  "detail": "Invented for James Planché's stage version of The Vampyre.",
+  "source_url": "https://www.theatrecrafts.com/pages/?p=1168",
+  "era": "Gas and limelight"
+ },
+ {
+  "date": "1837-12-26",
+  "label": "Limelight at Covent Garden",
+  "detail": "The first recorded use of limelight in a theater, under William Charles Macready.",
+  "source_url": "https://www.cambridge.org/core/journals/theatre-survey/article/more-light-on-the-limelight/9517FAA3CF393D09B2E604C0894BE8E1",
+  "era": "Gas and limelight"
+ },
+ {
+  "date": "1844",
+  "label": "Clara Webster",
+  "detail": "The dancer's skirts catch on a gas jet at Drury Lane. She dies three days later.",
+  "source_url": "https://api.vam.ac.uk/v2/object/O102669",
+  "era": "Gas and limelight"
+ },
+ {
+  "date": "1852",
+  "label": "The Corsican trap",
+  "detail": "A sliding trap lets a ghost glide across the stage in Dion Boucicault's The Corsican Brothers.",
+  "source_url": "https://www.theatrecrafts.com/pages/?p=1168",
+  "era": "Gas and limelight"
+ },
+ {
+  "date": "1862-11-15",
+  "label": "Emma Livry",
+  "detail": "The Paris Opera dancer's costume catches fire in rehearsal. She dies on July 26, 1863.",
+  "source_url": "https://en.wikipedia.org/wiki/Emma_Livry",
+  "era": "Gas and limelight"
+ },
+ {
+  "date": "1881-10-10",
+  "label": "The Savoy opens",
+  "detail": "Billed as the first public building lit entirely by electricity, with its stage still on gas.",
+  "source_url": "https://en.wikipedia.org/wiki/Savoy_Theatre",
+  "era": "Electric"
+ },
+ {
+  "date": "1881-12-28",
+  "label": "The Savoy's stage goes electric",
+  "detail": "At a matinee of Patience, D'Oyly Carte wraps a lit lamp in muslin to show it is safe.",
+  "source_url": "https://gsarchive.net/carte/savoy/electric.html",
+  "era": "Electric"
+ },
+ {
+  "date": "1888-03-03",
+  "label": "Federici's last exit",
+  "detail": "Frederick Federici goes down the trap at the end of Faust in Melbourne and dies in the green room.",
+  "source_url": "https://blogs.slv.vic.gov.au/such-was-life/federicis-ghost/",
+  "era": "Electric"
+ },
+ {
+  "date": "1889",
+  "label": "Counterweights in Chicago",
+  "detail": "The Chicago Auditorium gets what Boychuk calls the first counterweight rigging system in America.",
+  "source_url": "https://drypigment.net/2019/02/page/3/",
+  "era": "Electric"
+ },
+ {
+  "date": "1896-05-20",
+  "label": "The counterweight at the Palais Garnier",
+  "detail": "Part of the chandelier's rigging falls through the ceiling and kills Madame Chomette.",
+  "source_url": "https://www.newyorktheatreguide.com/news-features/discover-the-real-history-behind-the-phantom-of-the-opera",
+  "era": "Electric"
+ },
+ {
+  "date": "1955-11",
+  "label": "A ghost on the Piccadilly line",
+  "detail": "Jack Hayden reports a tall man in white gloves at Covent Garden station.",
+  "source_url": "https://london-beyond-time-and-place.com/william-terriss-the-ghost-of-a-murdered-actor/",
+  "era": "Electric"
+ },
+ {
+  "date": "2011-03-04",
+  "label": "OSHA cites Spider-Man",
+  "detail": "Three serious citations and $12,600 in proposed fines after four accidents.",
+  "source_url": "https://playbill.com/article/spider-man-turn-off-the-dark-issued-three-safety-violations-com-176829",
+  "era": "Now"
+ },
+ {
+  "date": "2016",
+  "label": "The ghosts lose their seats",
+  "detail": "The Palace in London unbolts and sells two seats it had kept for its ghosts.",
+  "source_url": "https://gracedavidsonlynch.substack.com/p/stage-fright-superstition-dramaturgy",
+  "era": "Now"
+ }
+]

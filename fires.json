@@ -1,0 +1,483 @@
+[
+ {
+  "name": "Globe Theatre",
+  "year": "1613",
+  "place": "London, England",
+  "kind": "Other",
+  "detail": "A cannon fired during a performance set the thatched roof alight, and the theater burned down.",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_building_or_structure_fires"
+ },
+ {
+  "name": "Burwell barn",
+  "year": "1727",
+  "place": "Burwell, Cambridgeshire, England",
+  "deaths": "78",
+  "kind": "Unknown",
+  "detail": "Fire in a barn during a puppet show. 51 of the dead were children.",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_building_or_structure_fires"
+ },
+ {
+  "name": "Covent Garden",
+  "year": "1808",
+  "place": "London, England",
+  "kind": "Unknown",
+  "detail": "Burned down, the first of two times in the century.",
+  "source_url": "https://19.bbk.ac.uk/articles/10.16995/ntn.793/galley/1265/download/Acta%20Journal"
+ },
+ {
+  "name": "Drury Lane",
+  "year": "1809",
+  "place": "London, England",
+  "kind": "Unknown",
+  "detail": "Burned 15 years after opening with an iron safety curtain.",
+  "source_url": "https://19.bbk.ac.uk/articles/10.16995/ntn.793/galley/1265/download/Acta%20Journal"
+ },
+ {
+  "name": "Richmond Theatre",
+  "year": "1811",
+  "place": "Richmond, Virginia, United States",
+  "deaths": "70 to 72",
+  "kind": "Candle",
+  "detail": "A chandelier was hoisted with its candles lit. The governor of Virginia was among the dead.",
+  "source_url": "https://encyclopediavirginia.org/entries/fire-richmond-theatre-1811/"
+ },
+ {
+  "name": "Lehmann's theater",
+  "year": "1836",
+  "place": "St. Petersburg, Russia",
+  "deaths": "about 800",
+  "kind": "Other",
+  "detail": "Gerhard blames a stage lamp hung too high. The count is his.",
+  "source_url": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t9j38nb33.txt"
+ },
+ {
+  "name": "Clara Webster at Drury Lane",
+  "year": "1844",
+  "place": "London, England",
+  "deaths": "1",
+  "kind": "Gas",
+  "detail": "A dancer's skirts caught on an open gas jet during The Revolt of the Harem. She died three days later.",
+  "source_url": "https://api.vam.ac.uk/v2/object/O102669"
+ },
+ {
+  "name": "Canton theater",
+  "year": "1845",
+  "place": "Guangzhou, China",
+  "deaths": "about 1,250 to 1,670 (disputed)",
+  "kind": "Unknown",
+  "detail": "A temporary theater of bamboo and matting with one exit. An 1845 newspaper gave 1,257 dead, an 1878 one 1,370; 1,670 is the figure usually repeated.",
+  "source_url": "https://paperspast.natlib.govt.nz/newspapers/WI18451126.2.25"
+ },
+ {
+  "name": "Karlsruhe theater",
+  "year": "1847",
+  "place": "Karlsruhe, Germany",
+  "deaths": "63",
+  "kind": "Gas",
+  "detail": "Began with the gas lighting in the Grand Duke's box. Of four exits, one was open.",
+  "source_url": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t9j38nb33.txt"
+ },
+ {
+  "name": "Covent Garden",
+  "year": "1856",
+  "place": "London, England",
+  "kind": "Unknown",
+  "detail": "The second Covent Garden theater to burn in 50 years.",
+  "source_url": "https://19.bbk.ac.uk/articles/10.16995/ntn.793/galley/1265/download/Acta%20Journal"
+ },
+ {
+  "name": "Livorno theater",
+  "year": "1857",
+  "place": "Livorno (Leghorn), Italy",
+  "deaths": "43 to 100",
+  "kind": "Pyrotechnics",
+  "detail": "A firework rocket. Gerhard gives the range.",
+  "source_url": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t9j38nb33.txt"
+ },
+ {
+  "name": "The Gale sisters and others",
+  "year": "1861",
+  "place": "Philadelphia, United States",
+  "deaths": "about 8",
+  "kind": "Unknown",
+  "detail": "One dancer's costume caught fire and others ran to help. The count is the Public Domain Review's.",
+  "source_url": "https://publicdomainreview.org/collection/fire-tests-with-textiles"
+ },
+ {
+  "name": "Emma Livry at the Paris Opera",
+  "year": "1862",
+  "place": "Paris, France",
+  "deaths": "1",
+  "kind": "Gas",
+  "detail": "Her costume caught on a gaslight in rehearsal on November 15. She died on July 26, 1863.",
+  "source_url": "https://en.wikipedia.org/wiki/Emma_Livry"
+ },
+ {
+  "name": "Tientsin theater",
+  "year": "1872",
+  "place": "Tianjin, China",
+  "deaths": "about 600",
+  "kind": "Unknown",
+  "detail": "An American newspaper gave this count six years later, in 1878.",
+  "source_url": "https://aadl.org/node/307048"
+ },
+ {
+  "name": "Brooklyn Theatre",
+  "year": "1876",
+  "place": "Brooklyn, New York, United States",
+  "deaths": "278 to 283",
+  "kind": "Other",
+  "detail": "A hanging border caught fire. The coroner listed 283; some accounts go to 350. Most of the dead were in the gallery.",
+  "source_url": "https://commonplace.online/article/tragedy-welfare-reform/?print=pdf"
+ },
+ {
+  "name": "Nice theater",
+  "year": "1881",
+  "place": "Nice, France",
+  "deaths": "150 to 200",
+  "kind": "Gas",
+  "detail": "A gas explosion while the border lights were being lit.",
+  "source_url": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t9j38nb33.txt"
+ },
+ {
+  "name": "National Theatre",
+  "year": "1881",
+  "place": "Prague, Bohemia",
+  "deaths": "0",
+  "kind": "Unknown",
+  "detail": "The brand new building partly burned during finishing works.",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_building_or_structure_fires"
+ },
+ {
+  "name": "Ringtheater",
+  "year": "1881",
+  "place": "Vienna, Austria",
+  "deaths": "384 (official)",
+  "kind": "Gas",
+  "detail": "The gas stage lights set the scenery on fire. Exits opened inward and the emergency lamps were out. Gerhard puts the dead at 450 or more.",
+  "source_url": "https://en.wikipedia.org/wiki/Ringtheater_fire"
+ },
+ {
+  "name": "Berdychiv circus",
+  "year": "1883",
+  "place": "Berdychiv, Russian Empire",
+  "deaths": "268 (official)",
+  "kind": "Other",
+  "detail": "A stableman smoking. Other reports said 430.",
+  "source_url": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t9j38nb33.txt"
+ },
+ {
+  "name": "Opéra-Comique",
+  "year": "1887",
+  "place": "Paris, France",
+  "deaths": "70 to 110",
+  "kind": "Gas",
+  "detail": "Gaslights set fire to scenery. The count is Gerhard's.",
+  "source_url": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t9j38nb33.txt"
+ },
+ {
+  "name": "Theatre Royal, Exeter",
+  "year": "1887",
+  "place": "Exeter, England",
+  "deaths": "186",
+  "kind": "Gas",
+  "detail": "A gauze touched a gas jet. The gallery had a single staircase.",
+  "source_url": "https://en.wikipedia.org/wiki/Exeter_Theatre_Royal_fire"
+ },
+ {
+  "name": "Porto theater",
+  "year": "1888",
+  "place": "Porto, Portugal",
+  "deaths": "170 to 240",
+  "kind": "Other",
+  "detail": "A rope caught near the border lights. A German handbook says 170, Gerhard 240.",
+  "source_url": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t9j38nb33.txt"
+ },
+ {
+  "name": "Iroquois Theatre",
+  "year": "1903",
+  "place": "Chicago, United States",
+  "deaths": "602",
+  "kind": "Electric",
+  "detail": "An arc light set fire to a curtain, the safety curtain jammed, and exits were locked or hidden.",
+  "source_url": "https://www.wttw.com/node/16687"
+ },
+ {
+  "name": "Rhoads Opera House",
+  "year": "1908",
+  "place": "Boyertown, Pennsylvania, United States",
+  "deaths": "about 170",
+  "kind": "Unknown",
+  "detail": "One of two theater fires a 1908 newspaper cable compared with Drury Lane's.",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_building_or_structure_fires"
+ },
+ {
+  "name": "Theatre Royal, Drury Lane",
+  "year": "1908",
+  "place": "London, England",
+  "kind": "Unknown",
+  "detail": "The iron curtain and iron doors saved the lower part of the auditorium. Damage was put at 73,000 pounds.",
+  "source_url": "https://paperspast.natlib.govt.nz/newspapers/NZTIM19080413.2.87"
+ },
+ {
+  "name": "Glen Cinema",
+  "year": "1929",
+  "place": "Paisley, Scotland",
+  "deaths": "about 70",
+  "kind": "Other",
+  "detail": "A smoking film canister set off a panic at a children's screening on New Year's Eve.",
+  "source_url": "https://en.wikipedia.org/wiki/Panic_bar"
+ },
+ {
+  "name": "Rhythm Night Club",
+  "year": "1940",
+  "place": "Natchez, Mississippi, United States",
+  "deaths": "209",
+  "kind": "Unknown",
+  "detail": "Spanish moss on the ceiling caught fire. The windows had been boarded up.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Cocoanut Grove",
+  "year": "1942",
+  "place": "Boston, United States",
+  "deaths": "492",
+  "kind": "Unknown",
+  "detail": "The deadliest nightclub fire in US history. It led to new rules on sprinklers and exits.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Beverly Hills Supper Club",
+  "year": "1977",
+  "place": "Southgate, Kentucky, United States",
+  "deaths": "165",
+  "kind": "Unknown",
+  "detail": "More than 200 others were injured.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Stardust",
+  "year": "1981",
+  "place": "Dublin, Ireland",
+  "deaths": "48",
+  "kind": "Unknown",
+  "detail": "A discotheque fire on February 14.",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_building_or_structure_fires"
+ },
+ {
+  "name": "Cinema Statuto",
+  "year": "1983",
+  "place": "Turin, Italy",
+  "deaths": "64",
+  "kind": "Unknown",
+  "detail": "A cinema fire on February 13.",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_building_or_structure_fires"
+ },
+ {
+  "name": "Alcalá 20",
+  "year": "1983",
+  "place": "Madrid, Spain",
+  "deaths": "about 80",
+  "kind": "Unknown",
+  "detail": "A dance hall fire in December.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Happy Land",
+  "year": "1990",
+  "place": "New York City, United States",
+  "deaths": "87",
+  "kind": "Arson",
+  "detail": "A man set fire to the club's only exit.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "La Fenice",
+  "year": "1996",
+  "place": "Venice, Italy",
+  "deaths": "0",
+  "kind": "Unknown",
+  "detail": "The opera house burned on January 29.",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_building_or_structure_fires"
+ },
+ {
+  "name": "Ozone Disco",
+  "year": "1996",
+  "place": "Quezon City, Philippines",
+  "deaths": "162",
+  "kind": "Unknown",
+  "detail": "Many of the dead were students celebrating the end of the school year.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Uphaar Cinema",
+  "year": "1997",
+  "place": "New Delhi, India",
+  "deaths": "59",
+  "kind": "Unknown",
+  "detail": "A cinema fire on June 13.",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_building_or_structure_fires"
+ },
+ {
+  "name": "Gothenburg disco",
+  "year": "1998",
+  "place": "Gothenburg, Sweden",
+  "deaths": "63",
+  "kind": "Arson",
+  "detail": "A youth disco. Four people were later convicted.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Luoyang disco",
+  "year": "2000",
+  "place": "Luoyang, China",
+  "deaths": "309",
+  "kind": "Other",
+  "detail": "Blamed on a welding accident.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Het Hemeltje",
+  "year": "2001",
+  "place": "Volendam, Netherlands",
+  "deaths": "14",
+  "kind": "Unknown",
+  "detail": "A cafe crowded for New Year. More than 200 were injured.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "The Station",
+  "year": "2003",
+  "place": "West Warwick, Rhode Island, United States",
+  "deaths": "100",
+  "kind": "Pyrotechnics",
+  "detail": "A band's pyrotechnics set fire to flammable foam.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "República Cromañón",
+  "year": "2004",
+  "place": "Buenos Aires, Argentina",
+  "deaths": "194",
+  "kind": "Pyrotechnics",
+  "detail": "A flare set fire to ceiling foam.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "King of Dancers",
+  "year": "2008",
+  "place": "Shenzhen, China",
+  "deaths": "44",
+  "kind": "Pyrotechnics",
+  "detail": "A fireworks show set fire to the ceiling, followed by a stampede.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Santika",
+  "year": "2009",
+  "place": "Bangkok, Thailand",
+  "deaths": "67",
+  "kind": "Pyrotechnics",
+  "detail": "Indoor fireworks after the New Year countdown.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Lame Horse",
+  "year": "2009",
+  "place": "Perm, Russia",
+  "deaths": "about 152",
+  "kind": "Pyrotechnics",
+  "detail": "Indoor fireworks lit a plastic ceiling decorated with branches.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Kiss",
+  "year": "2013",
+  "place": "Santa Maria, Brazil",
+  "deaths": "more than 200",
+  "kind": "Unknown",
+  "detail": "Soundproofing foam on the ceiling burned and gave off poisonous gas.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Colectiv",
+  "year": "2015",
+  "place": "Bucharest, Romania",
+  "deaths": "64",
+  "kind": "Pyrotechnics",
+  "detail": "Began during a rock band's pyrotechnics.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Ghost Ship",
+  "year": "2016",
+  "place": "Oakland, California, United States",
+  "deaths": "36",
+  "kind": "Unknown",
+  "detail": "An electronic music party in a warehouse with an illegally built second floor.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Liv's",
+  "year": "2022",
+  "place": "Yaoundé, Cameroon",
+  "deaths": "17",
+  "kind": "Pyrotechnics",
+  "detail": "The government suggested fireworks set the roof alight and reached stored cooking gas.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Sorong nightclub",
+  "year": "2022",
+  "place": "Sorong, Indonesia",
+  "deaths": "19",
+  "kind": "Unknown",
+  "detail": "Burned during a fight between two groups inside.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Murcia nightclubs",
+  "year": "2023",
+  "place": "Murcia, Spain",
+  "deaths": "13",
+  "kind": "Unknown",
+  "detail": "Spread from one club to two others.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Masquerade",
+  "year": "2024",
+  "place": "Istanbul, Turkey",
+  "deaths": "29",
+  "kind": "Unknown",
+  "detail": "The club was shut for renovation. The dead were workers.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Pulse",
+  "year": "2025",
+  "place": "Kočani, North Macedonia",
+  "deaths": "63",
+  "kind": "Pyrotechnics",
+  "detail": "A pyrotechnic flame set fire to the roof.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Arpora nightclub",
+  "year": "2025",
+  "place": "Goa, India",
+  "deaths": "25",
+  "kind": "Unknown",
+  "detail": "Kitchen workers and tourists were among the dead.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ },
+ {
+  "name": "Crans-Montana bar",
+  "year": "2026",
+  "place": "Crans-Montana, Switzerland",
+  "deaths": "at least 40",
+  "kind": "Unknown",
+  "detail": "A New Year's celebration at a ski resort bar. Count from an early report.",
+  "source_url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
+ }
+]
