@@ -1,33 +1,33 @@
 [
  {
   "n": 1,
+  "key": "lit-backstage",
+  "title": "Backstage: Haunted or Helpful? 3 Reasons Why Theaters Keep a Ghost Light (2025)",
+  "url": "https://www.backstage.com/magazine/article/why-theaters-keep-a-ghost-light-78277/"
+ },
+ {
+  "n": 2,
   "key": "lit-wiki",
   "title": "Wikipedia: Ghost light (theatre)",
   "url": "https://en.wikipedia.org/wiki/Ghost_light_(theatre)"
  },
  {
-  "n": 2,
+  "n": 3,
   "key": "lit-straz",
   "title": "Straz Center, Caught in the Act: The Ghost Light (2014)",
   "url": "https://blog.strazcenter.org/2014/10/30/the-ghost-light/?amp=1"
  },
  {
-  "n": 3,
+  "n": 4,
   "key": "lit-aact",
   "title": "American Association of Community Theatre: Ghostlight or Ghost Light",
   "url": "https://aact.org/ghostlight-or-ghost-light"
  },
  {
-  "n": 4,
+  "n": 5,
   "key": "lit-atlas",
   "title": "Atlas Obscura: The Story Behind the Ritual that Still Haunts Broadway (2015)",
   "url": "https://www.atlasobscura.com/articles/the-story-behind-the-ritual-that-still-haunts-broadway"
- },
- {
-  "n": 5,
-  "key": "lit-backstage",
-  "title": "Backstage: Haunted or Helpful? 3 Reasons Why Theaters Keep a Ghost Light (2025)",
-  "url": "https://www.backstage.com/magazine/article/why-theaters-keep-a-ghost-light-78277/"
  },
  {
   "n": 6,
@@ -667,27 +667,27 @@
  },
  {
   "n": 112,
-  "key": "gho-wplime",
-  "title": "Wikipedia: Limelight",
-  "url": "https://en.wikipedia.org/wiki/Limelight"
- },
- {
-  "n": 113,
   "key": "gho-hist",
   "title": "History: Where did the phrase \"in the limelight\" come from? (2015)",
   "url": "https://history.com/news/where-did-the-phrase-in-the-limelight-come-from"
  },
  {
-  "n": 114,
+  "n": 113,
   "key": "gho-grims",
   "title": "Grim's Dyke: The Savoy Theatre, home of Gilbert and Sullivan",
   "url": "https://grimsdyke.com/savoy-theatre-home-gilbert-sullivan/"
  },
  {
-  "n": 115,
+  "n": 114,
   "key": "gho-ansilime",
   "title": "ANSI Blog: In the Limelight, quicklime illumination",
   "url": "https://blog.ansi.org/ansi/limelight-origin-quicklime-illumination-history/"
+ },
+ {
+  "n": 115,
+  "key": "gho-wplime",
+  "title": "Wikipedia: Limelight",
+  "url": "https://en.wikipedia.org/wiki/Limelight"
  },
  {
   "n": 116,
@@ -697,1050 +697,1086 @@
  },
  {
   "n": 117,
+  "key": "gho-vamlivry",
+  "title": "Victoria and Albert Museum: Emma Livry as Farfalla in Le Papillon",
+  "url": "https://collections.vam.ac.uk/item/O63192/emma-livry-as-farfalla-in-figure-barre-jean-auguste/"
+ },
+ {
+  "n": 118,
   "key": "gho-livry",
   "title": "Wikipedia: Emma Livry",
   "url": "https://en.wikipedia.org/wiki/Emma_Livry"
  },
  {
-  "n": 118,
+  "n": 119,
   "key": "gho-pdr",
   "title": "Public Domain Review: Your Flannelette Cure, Fire Tests with Textiles",
   "url": "https://publicdomainreview.org/collection/fire-tests-with-textiles"
  },
  {
-  "n": 119,
+  "n": 120,
   "key": "gho-neat",
   "title": "Neatorama: The Ballet Girls Who Burned to Death (2016)",
   "url": "https://www.neatorama.com/2016/10/24/The-Ballet-Girls-Who-Burned-to-Death"
  },
  {
-  "n": 120,
-  "key": "gho-wpsavoy",
-  "title": "Wikipedia: Savoy Theatre",
-  "url": "https://en.wikipedia.org/wiki/Savoy_Theatre"
+  "n": 121,
+  "key": "gho-tcsavoy",
+  "title": "Theatrecrafts: Savoy Theatre, London",
+  "url": "https://theatrecrafts.com/pages/home/venues/uk-london-savoy-theatre/"
  },
  {
-  "n": 121,
+  "n": 122,
   "key": "gho-times3",
   "title": "Gilbert and Sullivan Archive: The Times on the new Savoy Theatre, October 3 (1881)",
   "url": "https://gsarchive.net/carte/savoy/description.html"
  },
  {
-  "n": 122,
+  "n": 123,
   "key": "gho-lights",
   "title": "Theatrecrafts archive: Lights magazine, on the Savoy anniversary",
   "url": "https://www.theatrecrafts.com/archive/lights/lights_01_15.pdf"
  },
  {
-  "n": 123,
+  "n": 124,
   "key": "gho-tabs",
   "title": "Theatrecrafts archive: Tabs, D'Oyly Carte Then and Now, by Peter Riley (1975)",
   "url": "https://www.theatrecrafts.com/archive/tabs/scans/1975_Vol33_3_3.pdf"
  },
  {
-  "n": 124,
+  "n": 125,
   "key": "gho-timesdec",
   "title": "Gilbert and Sullivan Archive: The Times on electric light on the Savoy stage, December 29 (1881)",
   "url": "https://gsarchive.net/carte/savoy/electric.html"
  },
  {
-  "n": 125,
+  "n": 126,
   "key": "gho-ncl",
   "title": "Newcastle University: Swan and the first fairy lights (2017)",
   "url": "https://www.ncl.ac.uk/press/articles/archive/2017/12/fairylights/"
  },
  {
-  "n": 126,
+  "n": 127,
   "key": "fir-gerhard",
   "title": "William Paul Gerhard: Theatre Fires and Panics (1896)",
   "url": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t9j38nb33.txt"
  },
  {
-  "n": 127,
+  "n": 128,
   "key": "fir-brookwiki",
   "title": "Wikipedia: Brooklyn Theatre fire",
   "url": "https://en.wikipedia.org/wiki/Brooklyn_Theatre"
  },
  {
-  "n": 128,
+  "n": 129,
   "key": "fir-nineteen",
   "title": "19: Interdisciplinary Studies in the Long Nineteenth Century: article on fire and the Victorian stage",
   "url": "https://19.bbk.ac.uk/articles/10.16995/ntn.793/galley/1265/download/Acta%20Journal"
  },
  {
-  "n": 129,
+  "n": 130,
   "key": "fir-lapham",
   "title": "ArtsJournal, from Lapham's Quarterly: A Frightening History of America's Theatre Fires (2019)",
   "url": "https://www.artsjournal.com/2019/10/a-frightening-history-of-americas-theatre-fires.html"
  },
  {
-  "n": 130,
+  "n": 131,
   "key": "fir-encva",
   "title": "Encyclopedia Virginia: Richmond Theatre Fire (1811)",
   "url": "https://encyclopediavirginia.org/entries/fire-richmond-theatre-1811/"
  },
  {
-  "n": 131,
+  "n": 132,
   "key": "fir-encvareport",
   "title": "Encyclopedia Virginia: Report of the Committee of Investigation, Richmond Enquirer (1811)",
   "url": "https://encyclopediavirginia.org/primary-documents/report-of-the-committee-of-investigation-richmond-enquirer-december-31-1811/"
  },
  {
-  "n": 132,
+  "n": 133,
   "key": "fir-richwiki",
   "title": "Wikipedia: Richmond Theatre fire",
   "url": "https://en.wikipedia.org/wiki/Richmond_Theatre_fire"
  },
  {
-  "n": 133,
+  "n": 134,
   "key": "fir-commonplace",
   "title": "Commonplace: Tragedy, Welfare, and Reform: The Impact of the Brooklyn Theatre Fire of 1876",
   "url": "https://commonplace.online/article/tragedy-welfare-reform/?print=pdf"
  },
  {
-  "n": 134,
+  "n": 135,
   "key": "fir-brookmap",
   "title": "Wikipedia: Brooklyn Theater Fire Schematic, with notes from the fire marshal's report",
   "url": "https://en.wikipedia.org/wiki/File:Brooklyn_Theater_Fire_Schematic.svg"
  },
  {
-  "n": 135,
+  "n": 136,
   "key": "fir-gutbrook",
   "title": "Project Gutenberg: Burning of the Brooklyn Theatre (1877)",
   "url": "https://www.gutenberg.org/cache/epub/37391/pg37391-images.html"
  },
  {
-  "n": 136,
+  "n": 137,
   "key": "fir-brownstoner",
   "title": "Brownstoner: Walkabout: The Brooklyn Theatre Fire, part 2",
   "url": "https://www.brownstoner.com/brooklyn-life/walkabout-the-b-2"
  },
  {
-  "n": 137,
+  "n": 138,
   "key": "fir-ringwiki",
   "title": "Wikipedia: Ringtheater fire",
   "url": "https://en.wikipedia.org/wiki/Ringtheater_fire"
  },
  {
-  "n": 138,
-  "key": "fir-exwiki",
-  "title": "Wikipedia: Exeter Theatre Royal fire",
-  "url": "https://en.wikipedia.org/wiki/Exeter_Theatre_Royal_fire"
+  "n": 139,
+  "key": "fir-crowds",
+  "title": "Working With Crowds: Vienna Ringtheater fire, 8 December 1881",
+  "url": "https://www.workingwithcrowds.com/vienna-ringtheater-fire/"
  },
  {
-  "n": 139,
+  "n": 140,
+  "key": "fir-histvienna",
+  "title": "History: Theater fire kills hundreds in Vienna",
+  "url": "https://www.history.com/this-day-in-history/december-8/theater-fire-kills-hundreds-in-vienna"
+ },
+ {
+  "n": 141,
+  "key": "fir-fia",
+  "title": "Fire Industry Association: Theatre Royal fire, 1887",
+  "url": "https://fia.uk.com/news/blogs/on-this-day-historic-disaster-theatre-royal-fire-1887.html"
+ },
+ {
+  "n": 142,
   "key": "fir-exmem",
   "title": "Exeter Memories: Theatre Royal Fire, 1887",
   "url": "https://exetermemories.co.uk/em/theatre_fire.php"
  },
  {
-  "n": 140,
+  "n": 143,
+  "key": "fir-exwiki",
+  "title": "Wikipedia: Exeter Theatre Royal fire",
+  "url": "https://en.wikipedia.org/wiki/Exeter_Theatre_Royal_fire"
+ },
+ {
+  "n": 144,
+  "key": "fir-spectator",
+  "title": "The Spectator, September 10, 1887: The calamity at Exeter",
+  "url": "https://archive.spectator.co.uk/article/10th-september-1887/9/the-calamity-at-exeter"
+ },
+ {
+  "n": 145,
+  "key": "fir-graces",
+  "title": "Grace's Guide: Theatre Royal, Exeter",
+  "url": "https://gracesguide.co.uk/Theatre_Royal,_Exeter"
+ },
+ {
+  "n": 146,
   "key": "fir-hansard",
   "title": "Hansard, House of Commons: Theatres, Official Surveys (6 September 1887)",
   "url": "https://api.parliament.uk/historic-hansard/commons/1887/sep/06/theatres-official-surveys-burning-of-the"
  },
  {
-  "n": 141,
+  "n": 147,
   "key": "fir-wwc",
   "title": "Working With Crowds: Canton Theatre Fire report",
   "url": "https://www.workingwithcrowds.com/?p=38707"
  },
  {
-  "n": 142,
+  "n": 148,
   "key": "fir-wellington",
   "title": "Wellington Independent, via Papers Past: report of the Canton theater fire (26 November 1845)",
   "url": "https://paperspast.natlib.govt.nz/newspapers/WI18451126.2.25"
  },
  {
-  "n": 143,
+  "n": 149,
   "key": "fir-argus",
   "title": "Michigan Argus, via Ann Arbor District Library: Theatrical Burnings (May 31, 1878)",
   "url": "https://aadl.org/node/307048"
  },
  {
-  "n": 144,
+  "n": 150,
   "key": "fir-paderborn",
   "title": "Paderborn University Library: German handbook on theater building (digitized)",
   "url": "https://digital.ub.uni-paderborn.de/download/pdf/7464882.pdf"
  },
  {
-  "n": 145,
+  "n": 151,
   "key": "fir-astc",
   "title": "American Society of Theatre Consultants: Origins of the 50-ft Stage Rule for Fire Safety Curtains (2023)",
   "url": "https://theatreconsultants.org/?p=3803"
  },
  {
-  "n": 146,
+  "n": 152,
   "key": "fir-pbs",
   "title": "PBS NewsHour: A look at some of the worst fires in bars, nightclubs and music venues (2026)",
   "url": "https://www.pbs.org/newshour/world/a-look-at-some-of-the-worst-fires-in-bars-nightclubs-and-music-venues"
  },
  {
-  "n": 147,
+  "n": 153,
   "key": "fir-smith",
   "title": "Smithsonian Magazine: The Iroquois Theater Disaster Killed Hundreds and Changed Fire Safety Forever",
   "url": "https://www.smithsonianmag.com/history/how-theater-blaze-killed-hundreds-forever-changed-way-we-approach-fire-safety-180969315/"
  },
  {
-  "n": 148,
+  "n": 154,
   "key": "fir-iroqwiki",
   "title": "Wikipedia: Iroquois Theatre fire, citing Hatch and Brandt (both 2003)",
   "url": "https://en.wikipedia.org/wiki/Iroquois_Theatre"
  },
  {
-  "n": 149,
+  "n": 155,
   "key": "fir-cbs",
   "title": "CBS News Chicago: Chicago Hauntings: the Iroquois Theater fire",
   "url": "https://www.cbsnews.com/chicago/news/chicago-hauntings-iroquois-theater-fire"
  },
  {
-  "n": 150,
+  "n": 156,
   "key": "fir-loc",
   "title": "Library of Congress, In Custodia Legis: On the Shelf: Fire codes (2015)",
   "url": "https://blogs.loc.gov/law/2015/12/on-the-shelf-fire-codes/"
  },
  {
-  "n": 151,
+  "n": 157,
   "key": "fir-smart",
   "title": "Smithsonian Magazine: A 1903 Fire at a Chicago Theater Killed 602 People",
   "url": "https://www.smithsonianmag.com/smart-news/a-1903-fire-at-a-chicago-theater-killed-602-people-prompting-enduring-safety-reforms-180985661/"
  },
  {
-  "n": 152,
+  "n": 158,
   "key": "fir-wttw",
   "title": "WTTW: Chicago Stories, the Iroquois Theater fire",
   "url": "https://www.wttw.com/node/16687"
  },
  {
-  "n": 153,
+  "n": 159,
   "key": "fir-history",
   "title": "History: Fire breaks out in Chicago theater",
   "url": "https://www.history.com/this-day-in-history/december-30/fire-breaks-out-in-chicago-theater"
  },
  {
-  "n": 154,
+  "n": 160,
   "key": "fir-mcmullen",
   "title": "IroquoisTheater.com: William McMullen, arc lamp operator",
   "url": "https://iroquoistheater.com/william-mcmullen-operator-notorious-arc-lamp-iroquois-theater.php"
  },
  {
-  "n": 155,
+  "n": 161,
   "key": "fir-courts",
   "title": "IroquoisTheater.com: Why did courts take so long in Iroquois Theater fire cases",
   "url": "https://www.iroquoistheater.com/pics/why-did-courts-take-so-long-in-iroquois-theater-fire-cases.pdf"
  },
  {
-  "n": 156,
+  "n": 162,
   "key": "fir-conspec",
   "title": "The Construction Specifier: Standards and applications for smoke- and fire-protective curtains",
   "url": "https://www.constructionspecifier.com/?p=57731"
  },
  {
-  "n": 157,
+  "n": 163,
   "key": "fir-myschi",
   "title": "Mysterious Chicago: The Iroquois Theatre Fire",
   "url": "https://mysteriouschicago.com/the-iroquois-theatre-fire-or-how-bad-was-mr-blue-beard/"
  },
  {
-  "n": 158,
+  "n": 164,
   "key": "fir-horror",
   "title": "Project Gutenberg: Chicago's Awful Theater Horror (1904), with the coroner's jury verdict",
   "url": "https://gutenberg.org/files/39280/39280-h/39280-h.htm"
  },
  {
-  "n": 159,
+  "n": 165,
   "key": "fir-kelley",
   "title": "Northwestern University, Florence Kelley in Chicago: The Iroquois Theatre fire",
   "url": "https://florencekelley.northwestern.edu/historical/iroquois"
  },
  {
-  "n": 160,
+  "n": 166,
   "key": "fir-dominion",
   "title": "Dominion (Wellington), via Papers Past: Fire in a Theatre (27 March 1908)",
   "url": "https://paperspast.natlib.govt.nz/newspapers/DOM19080327.2.55"
  },
  {
-  "n": 161,
+  "n": 167,
   "key": "fir-prinzler",
   "title": "I Dig Hardware: How It All Began, by Carl Prinzler (1930s, reprinted 2009)",
   "url": "https://idighardware.com/2009/05/how-it-all-began/"
  },
  {
-  "n": 162,
+  "n": 168,
   "key": "fir-umn",
   "title": "University of Minnesota Law Library: The Iroquois Theater Cases, law review criticism",
   "url": "https://librarycollections.law.umn.edu/documents/darrow/Iroqois%20Theater%20Law%20rev%20Criticism.pdf"
  },
  {
-  "n": 163,
+  "n": 169,
   "key": "fir-peopledavis",
   "title": "Illinois Circuit Court Reports: People v. Will J. Davis (9 March 1907)",
   "url": "https://cap-redacted-demo.lil.tools/ill-cir-ct-rep/2/html/0395-01.html"
  },
  {
-  "n": 164,
+  "n": 170,
   "key": "fir-legal",
   "title": "IroquoisTheater.com: Legal proceedings overview",
   "url": "https://www.iroquoistheater.com/iroquois-theater-fire-legal-proceedings-overview.php"
  },
  {
-  "n": 165,
+  "n": 171,
   "key": "fir-mayer",
   "title": "IroquoisTheater.com: Levy Mayer, defense attorney",
   "url": "https://iroquoistheater.com/levy-mayer-iroquois-theater-defense-attorney.php"
  },
  {
-  "n": 166,
+  "n": 172,
   "key": "fir-wikilist",
   "title": "Wikipedia: List of building or structure fires",
   "url": "https://en.wikipedia.org/wiki/List_of_building_or_structure_fires"
  },
  {
-  "n": 167,
+  "n": 173,
   "key": "fir-cinema",
   "title": "Cinema Treasures: Colonial Theatre, Chicago",
   "url": "https://cinematreasures.org/theaters/3696"
  },
  {
-  "n": 168,
+  "n": 174,
   "key": "fir-crashbar",
   "title": "Wikipedia: Crash bar",
   "url": "https://en.wikipedia.org/wiki/Crash_bar"
  },
  {
-  "n": 169,
+  "n": 175,
   "key": "fir-indy",
   "title": "Encyclopedia of Indianapolis: Panic Bar",
   "url": "https://indyencyclopedia.org/panic-bar/"
  },
  {
-  "n": 170,
+  "n": 176,
   "key": "fir-adobe",
   "title": "Angelyk Herrera: Iroquois Theater Fire, quoting a talk on Prinzler",
   "url": "https://spark.adobe.com/page/umtVWLfIPkur0"
  },
  {
-  "n": 171,
+  "n": 177,
   "key": "fir-castle",
   "title": "Newcastle Castle: The North East's Links to Crash Bar Exits",
   "url": "https://www.newcastlecastle.co.uk/castle-blog/the-exits-are-located-here-here-and-here-the-north-easts-links-to-crash-bar-exits"
  },
  {
-  "n": 172,
+  "n": 178,
   "key": "fir-curtaincom",
   "title": "Wikipedia: Safety curtain",
   "url": "https://en.wikipedia.org/wiki/Fire_curtain"
  },
  {
-  "n": 173,
+  "n": 179,
   "key": "fir-conspec5",
   "title": "The Construction Specifier: Standards and applications for smoke- and fire-protective curtains, page 5",
   "url": "https://www.constructionspecifier.com/standards-applications-smoke-fire-protective-curtains/5/"
  },
  {
-  "n": 174,
+  "n": 180,
   "key": "fir-bayern",
   "title": "State of Bavaria: Versammlungsstättenverordnung, section 23, Schutzvorhang",
   "url": "https://www.gesetze-bayern.de/Content/Pdf/BayVStaettV-23?all=False"
  },
  {
-  "n": 175,
+  "n": 181,
   "key": "fir-austria",
   "title": "Republic of Austria: Bundestheatersicherheitsverordnung, BGBl. 683/1992",
   "url": "https://www.ris.bka.gv.at/Dokumente/BgblPdf/1992_683_0/1992_683_0.pdf"
  },
  {
-  "n": 176,
+  "n": 182,
   "key": "fir-tcrafts",
   "title": "Theatrecrafts.com: Safety Curtains",
   "url": "https://theatrecrafts.com/pages/home/topics/theatre-space-design/safety-curtains/"
  },
  {
-  "n": 177,
+  "n": 183,
   "key": "fir-ttrust",
   "title": "Theatres Trust: Eighteenth-century theatre",
   "url": "https://www.theatrestrust.org.uk/resources/exploring-theatres/history-of-theatres/eighteenth-century-theatre"
  },
  {
-  "n": 178,
+  "n": 184,
   "key": "fir-gaspey",
   "title": "Heidelberg University Library: Gaspey's history of London, Drury Lane Theatre (1852)",
   "url": "https://digi.ub.uni-heidelberg.de/diglit/gaspey1852/0303"
  },
  {
-  "n": 179,
+  "n": 185,
   "key": "fir-lfb",
   "title": "London Fire Brigade Museum: Fire in Theatres, by Captain Sir Eyre Massey Shaw",
   "url": "https://www.london-fire.gov.uk/museum/london-fire-brigade-history-and-stories/trailblazers/captain-sir-eyre-massey-shaw/fire-in-theatres"
  },
  {
-  "n": 180,
+  "n": 186,
   "key": "fir-rics",
   "title": "RICS Built Environment Journal: on the origins of fire evacuation guidance",
   "url": "https://ww3.rics.org/uk/en/journals/built-environment-journal/fire-evacuation-exit-advice-building-control-surveyors.html"
  },
  {
-  "n": 181,
+  "n": 187,
   "key": "fir-htp",
   "title": "Historic Theatre Photography: Fire Safety Curtains",
   "url": "https://historictheatrephotos.com/Research/Fire-Safety-Curtains"
  },
  {
-  "n": 182,
+  "n": 188,
   "key": "fir-astcsmoke",
   "title": "American Society of Theatre Consultants: Proscenium Opening Protection via Smoke Control (2019)",
   "url": "https://theatreconsultants.org/proscenium-opening-protection-via-smoke-control/"
  },
  {
-  "n": 183,
+  "n": 189,
   "key": "fir-nyc1",
   "title": "New York City Building Code: proscenium wall",
   "url": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-167391"
  },
  {
-  "n": 184,
+  "n": 190,
   "key": "fir-nyc2",
   "title": "New York City Building Code 410.3.5: Proscenium curtain",
   "url": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-167407"
  },
  {
-  "n": 185,
+  "n": 191,
   "key": "fir-astcsmoke2",
   "title": "American Society of Theatre Consultants: Proscenium Opening Protection via Smoke Control, on costs and design",
   "url": "https://theatreconsultants.org/?p=2253"
  },
  {
-  "n": 186,
+  "n": 192,
   "key": "fir-edin",
   "title": "City of Edinburgh Council: Theatre licence standard conditions",
   "url": "https://www.edinburgh.gov.uk/downloads/file/24548/theatre-licence-standard-conditions"
  },
  {
-  "n": 187,
+  "n": 193,
   "key": "fir-gib",
   "title": "Government of Gibraltar: Entertainments regulations (1932)",
   "url": "https://gibraltarlaws.gov.gi/uploads/legislations/entertainments/1932.12.15/1932.12.15.pdf"
  },
  {
-  "n": 188,
+  "n": 194,
   "key": "fir-hk",
   "title": "Hong Kong Leisure and Cultural Services Department: Practice, Safety Curtain",
   "url": "https://www2.lcsd.gov.hk/en/tech/common/pdf/en/0%20-%20Practise%20-%20Safety%20Curtain%20-%20E.pdf"
  },
  {
-  "n": 189,
+  "n": 195,
   "key": "fir-nzherald",
   "title": "New Zealand Herald, via Papers Past: In Case of Fire (19 August 1909)",
   "url": "https://paperspast.natlib.govt.nz/newspapers/NZH19090819.2.80"
  },
  {
-  "n": 190,
+  "n": 196,
   "key": "fir-nztimes",
   "title": "New Zealand Times, via Papers Past: Drury Lane Theatre (13 April 1908)",
   "url": "https://paperspast.natlib.govt.nz/newspapers/NZTIM19080413.2.87"
  },
  {
-  "n": 191,
+  "n": 197,
   "key": "fir-colorado",
   "title": "University of Colorado Boulder, Fire and Life Safety: Theaters and props",
   "url": "https://colorado.edu/firelifesafety/content/theaters-and-props-pdf"
  },
  {
-  "n": 192,
+  "n": 198,
   "key": "fir-capital",
   "title": "Capital Theatres, Edinburgh: Festival Theatre risk assessment guidance (2015)",
   "url": "https://www.capitaltheatres.com/media/2072/fctt_risk_assessment_guidance_festival_theatre_2015.pdf"
  },
  {
-  "n": 193,
+  "n": 199,
   "key": "fir-blue",
   "title": "Blue Room technical forum: The Iron, does it have to be shown?",
   "url": "https://www.blue-room.org.uk/topic/24937-the-iron-does-it-have-to-be-shown/"
  },
  {
-  "n": 194,
+  "n": 200,
   "key": "fir-orf2023",
   "title": "ORF: Neuer Eiserner Vorhang von Anselm Kiefer (2023)",
   "url": "https://orf.at/stories/3339191/"
  },
  {
-  "n": 195,
+  "n": 201,
   "key": "fir-orf2014",
   "title": "ORF Wien: Vorhang als Labyrinth (2014)",
   "url": "https://wien.orf.at/v2/news/stories/2679302/"
  },
  {
-  "n": 196,
+  "n": 202,
   "key": "fir-orf2011",
   "title": "ORF Wien: Eiserner Vorhang mit Gedanken (2011)",
   "url": "https://wien.orf.at/v2/news/stories/2507229/"
  },
  {
-  "n": 197,
+  "n": 203,
   "key": "fir-orf2012",
   "title": "ORF Wien: Eiserner Vorhang vom iPad (2012)",
   "url": "https://wien.orf.at/v2/news/stories/2559764/"
  },
  {
-  "n": 198,
+  "n": 204,
   "key": "fir-mip",
   "title": "museum in progress: Safety Curtain 2025/2026",
   "url": "https://www.mip.at/en/creations/eiserner-vorhang-2025-2026/"
  },
  {
-  "n": 199,
+  "n": 205,
   "key": "fir-orf2026",
   "title": "ORF Wien: Brandl gestaltete Eisernen Vorhang (2026)",
   "url": "https://wien.orf.at/stories/3370463/"
  },
  {
-  "n": 200,
+  "n": 206,
   "key": "gho-apollo",
   "title": "Apollo Civic Theatre: the hemp house",
   "url": "https://apollocivictheatre.org/?p=8350"
  },
  {
-  "n": 201,
+  "n": 207,
   "key": "gho-cb",
   "title": "ControlBooth forum: Stagehands at the National Theatre, 1959 film",
   "url": "https://www.controlbooth.com/goto/post?id=269660"
  },
  {
-  "n": 202,
+  "n": 208,
   "key": "gho-at",
   "title": "American Theatre: Hemp Houses, Know the Ropes (2017)",
   "url": "https://americantheatre.org/2017/12/18/hemp-houses-know-the-ropes"
  },
  {
-  "n": 203,
+  "n": 209,
   "key": "gho-ansiblog",
   "title": "ANSI Blog: ANSI E1.4-1-2022, Manual Counterweight Rigging Systems",
   "url": "https://blog.ansi.org/ansi/ansi-e1-4-1-2022-stage-rigging-systems/"
  },
  {
-  "n": 204,
+  "n": 210,
   "key": "gho-dry",
   "title": "Dry Pigment: Tales from a Scenic Artist and Scholar, part 671 (2019)",
   "url": "https://drypigment.net/2019/02/page/3/"
  },
  {
-  "n": 205,
+  "n": 211,
   "key": "gho-gspec",
   "title": "GlobalSpec: ANSI/ESTA E1.4-1, scope and exclusions",
   "url": "https://standards.globalspec.com/std/14571566/e1-4-1"
  },
  {
-  "n": 206,
+  "n": 212,
   "key": "gho-oreilly",
   "title": "Entertainment Rigging, chapter 6: Counterweight Rigging, by Karen Butler",
   "url": "https://oreilly.com/library/view/entertainment-rigging-for/9780415702744/012_9780203795415_chapter6.html"
  },
  {
-  "n": 207,
+  "n": 213,
   "key": "gho-cuny",
   "title": "CUNY Manifold: stage rigging chapter",
   "url": "https://cuny.manifoldapp.org/read/table-of-contents-235eea21-4b61-40d1-a134-086621f9e947/section/58089a2c-4a09-453c-af2a-1b43fe0dced3"
  },
  {
-  "n": 208,
+  "n": 214,
   "key": "gho-tctraps",
   "title": "Theatrecrafts: Trap Doors on Stage",
   "url": "https://www.theatrecrafts.com/pages/?p=1168"
  },
  {
-  "n": 209,
+  "n": 215,
   "key": "gho-vammodel",
   "title": "Victoria and Albert Museum: Theatre Royal Drury Lane, theatre model, O145043",
   "url": "https://collections.vam.ac.uk/item/O145043/theatre-royal-drury-lane-theatre-model-hollyman-jh"
  },
  {
-  "n": 210,
+  "n": 216,
   "key": "gho-vamstar",
   "title": "Victoria and Albert Museum: Star trap, O171646",
   "url": "https://collections.vam.ac.uk/item/O171646/star-trap-unknown"
  },
  {
-  "n": 211,
+  "n": 217,
   "key": "gho-tcdoors",
   "title": "Theatrecrafts glossary: Trap Doors and Lifts On Stage",
   "url": "https://theatrecrafts.com/pages/home/glossary-of-technical-theatre-terms/trap-doors-stage/"
  },
  {
-  "n": 212,
+  "n": 218,
   "key": "gho-wpmach",
   "title": "Wikipedia: Stage machinery",
   "url": "https://en.wikipedia.org/wiki/Stage_machinery"
  },
  {
-  "n": 213,
+  "n": 219,
   "key": "gho-hell",
   "title": "Performance Research: article on the understage as Hell (2021)",
   "url": "https://informahealthcare.com/doi/abs/10.1080/13528165.2021.1958637"
  },
  {
-  "n": 214,
+  "n": 220,
   "key": "gho-bov",
   "title": "Bristol Old Vic: Someone call a doctor",
   "url": "https://bristololdvic.org.uk/blog/someone-call-a-doctor"
  },
  {
-  "n": 215,
+  "n": 221,
   "key": "gho-khaleej",
   "title": "Khaleej Times: Performer killed in accident on stage during opera (2021)",
   "url": "https://www.khaleejtimes.com/world/rest-of-asia/performer-killed-in-accident-on-stage-during-opera"
  },
  {
-  "n": 216,
+  "n": 222,
   "key": "gho-cfm",
   "title": "Classic FM: Tragedy at Moscow's Bolshoi Theatre (2021)",
   "url": "https://classicfm.com/music-news/tragedy-at-moscows-bolshoi-theatre-as-actor-killed-on-stage-during-opera"
  },
  {
-  "n": 217,
+  "n": 223,
   "key": "gho-nbc",
   "title": "NBC News: Actor dies in accident at Bolshoi Theater (2021)",
   "url": "https://www.nbcnews.com/news/world/actor-dies-accident-bolshoi-theater-n1281181"
  },
  {
-  "n": 218,
+  "n": 224,
   "key": "gho-inq",
   "title": "Inquirer: Bolshoi Theatre performer killed in accident on stage during opera (2021)",
   "url": "https://entertainment.inquirer.net/?p=423653"
  },
  {
-  "n": 219,
+  "n": 225,
   "key": "gho-interlude",
   "title": "Interlude: Five Opera Singers Who Died Onstage",
   "url": "https://interlude.hk/five-opera-singers-who-died-onstage/"
  },
  {
-  "n": 220,
+  "n": 226,
   "key": "gho-osh",
   "title": "Occupational Health and Safety: OSHA Cites Spider-Man Production Company Over Fall Hazards (2011)",
   "url": "https://ohsonline.com/articles/2011/03/04/osha-cites-spider-man-production-company-over-fall-hazards.aspx"
  },
  {
-  "n": 221,
+  "n": 227,
   "key": "gho-ehs",
   "title": "EHS Today: OSHA Catches Spider Man in its Net (2011)",
   "url": "https://www.ehstoday.com/standards/osha/article/21905316/osha-catches-spider-man-in-its-net"
  },
  {
-  "n": 222,
+  "n": 228,
   "key": "gho-pbspider",
   "title": "Playbill: Spider-Man Turn Off the Dark Issued Three Safety Violations (2011)",
   "url": "https://playbill.com/article/spider-man-turn-off-the-dark-issued-three-safety-violations-com-176829"
  },
  {
-  "n": 223,
+  "n": 229,
   "key": "gho-cbsny2",
   "title": "CBS New York: Safety Inspectors Slap Spider-Man Show With 2 Violations (2011)",
   "url": "https://www.cbsnews.com/newyork/news/safety-inspectors-slap-spider-man-show-with-2-violations"
  },
  {
-  "n": 224,
+  "n": 230,
   "key": "gho-cbsny1",
   "title": "CBS New York: Spider-Man on Broadway slapped with violations (2011)",
   "url": "https://www.cbsnews.com/newyork/news/spider-man-on-broadway-slapped-with-violations"
  },
  {
-  "n": 225,
+  "n": 231,
   "key": "gho-wt",
   "title": "Associated Press in The Washington Times: NY cites Spider-Man producers for safety lapses (2011)",
   "url": "https://m.washingtontimes.com/news/2011/feb/13/ny-cites-spider-man-producers-for-safety-lapses/"
  },
  {
-  "n": 226,
+  "n": 232,
   "key": "gho-cbsspider",
   "title": "CBS News: Spider-Man caught in OSHA's web (2011)",
   "url": "https://www.cbsnews.com/news/spider-man-caught-in-oshas-web"
  },
  {
-  "n": 227,
+  "n": 233,
   "key": "gho-tmspider",
   "title": "TheaterMania: Federal Regulators Cite Broadway's Spider-Man for Safety Violations (2011)",
   "url": "https://www.theatermania.com/news/federal-regulators-cite-broadways-spider-man-for-safety-violations_34833/"
  },
  {
-  "n": 228,
+  "n": 234,
   "key": "gho-esta03",
   "title": "ESTA: BSR E1.4-3 draft, Manually Operated Hoists",
   "url": "https://tsp.esta.org/tsp/documents/docs/BSR_E1-4-3-202x_Rig2026-2009r0.pdf"
  },
  {
-  "n": 229,
+  "n": 235,
   "key": "gho-estarig",
   "title": "ESTA: Rigging Working Group, publications",
   "url": "https://tsp.esta.org/tsp/working_groups/RIG/rig.html"
  },
  {
-  "n": 230,
+  "n": 236,
   "key": "gho-e14",
   "title": "ESTA: ANSI E1.4-2009, preview pages (2009)",
   "url": "https://webstore.ansi.org/preview-pages/ESTA/preview_E1-4_2009.pdf"
  },
  {
-  "n": 231,
+  "n": 237,
   "key": "lit-aacth",
   "title": "American Association of Community Theatre: Theatre Terms, H",
   "url": "https://aact.org/theatre-terms-view/h"
  },
  {
-  "n": 232,
+  "n": 238,
   "key": "lit-oreilly",
   "title": "Stage Management Basics: American to British glossary",
   "url": "https://www.oreilly.com/library/view/stage-management-basics/9781317336525/xhtml/Glossary2.xhtml"
  },
  {
-  "n": 233,
+  "n": 239,
   "key": "lit-coactors",
   "title": "In the Company of Actors: Theatre Glossary",
   "url": "https://inthecompanyofactors.com.au/education/theatre-glossary"
  },
  {
-  "n": 234,
+  "n": 240,
   "key": "lit-tcb",
   "title": "Theatrecrafts: Glossary of Technical Theatre Terms, Beginners",
   "url": "https://theatrecrafts.com/pages/?p=1015"
  },
  {
-  "n": 235,
+  "n": 241,
   "key": "lit-cuadc",
   "title": "Cambridge University Amateur Dramatic Club: Technical Glossary",
   "url": "https://wiki.cuadc.org/wiki/Cues"
  },
  {
-  "n": 236,
+  "n": 242,
   "key": "lit-prompt",
   "title": "Wikipedia: Prompt corner",
   "url": "https://en.wikipedia.org/wiki/Prompt_corner"
  },
  {
-  "n": 237,
+  "n": 243,
   "key": "lit-scu",
   "title": "Santa Clara University: An Amateur Guide to Stage Management, cues",
   "url": "https://webpages.scu.edu/ftp/SFetter/sm05.html"
  },
  {
-  "n": 238,
+  "n": 244,
   "key": "lit-tc459",
   "title": "Theatrecrafts: Calls and Cans and Comms",
   "url": "https://www.theatrecrafts.com/pages/?p=459"
  },
  {
-  "n": 239,
+  "n": 245,
   "key": "lit-ucf",
   "title": "University of Central Florida: Theatre Terminology",
   "url": "https://webcourses.ucf.edu/courses/1399577/modules/items/15489925"
  },
  {
-  "n": 240,
+  "n": 246,
   "key": "lit-ia470",
   "title": "IATSE Local 470: Stagespeak",
   "url": "https://ia470.com/education/stagespeak.htm"
  },
  {
-  "n": 241,
+  "n": 247,
   "key": "lit-cuadcbook",
   "title": "Cambridge University Amateur Dramatic Club: Technical Glossary (Book)",
   "url": "https://wiki.cuadc.org/wiki/Book"
  },
  {
-  "n": 242,
+  "n": 248,
   "key": "lit-ontdark",
   "title": "Government of Ontario: Working dark, Safety Guidelines for the Live Performance Industry",
   "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/working-dark"
  },
  {
-  "n": 243,
+  "n": 249,
   "key": "lit-usitt",
   "title": "Teqniqal Systems: USITT session on work and task lighting (2012)",
   "url": "https://de.slideshare.net/teqniqal/usitt-2012-session-work-task-lighting"
  },
  {
-  "n": 244,
+  "n": 250,
   "key": "lit-usittterms",
   "title": "USITT: BACKstage Venue Terminology (2020)",
   "url": "https://www.usitt.org/sites/default/files/2020-08/BACKstage%20Venue%20Terminology.pdf"
  },
  {
-  "n": 245,
+  "n": 251,
   "key": "lit-murray",
   "title": "Murray State University: Theatre Safety Plan",
   "url": "https://www.murraystate.edu/about/Offices/esh/LabSafety/media/Theatre_Safety_Plan.doc"
  },
  {
-  "n": 246,
+  "n": 252,
   "key": "lit-pit",
   "title": "Ontario Ministry of Labour: Orchestra pits guideline",
   "url": "https://www.labour.gov.on.ca/english/hs/pubs/liveperformance/gl_live_pits.php"
  },
  {
-  "n": 247,
+  "n": 253,
   "key": "lit-equity",
   "title": "Actors' Equity Association: Safety Tips For Use of Firearms",
   "url": "https://actorsequity.org/resources/Producers/safe-and-sanitary/safety-tips-for-use-of-firearms"
  },
  {
-  "n": 248,
+  "n": 254,
   "key": "lit-tcweap",
   "title": "Theatrecrafts: Weapons on Stage",
   "url": "https://theatrecrafts.com/pages/home/topics/stage-management/weapons-on-stage/"
  },
  {
-  "n": 249,
+  "n": 255,
   "key": "lit-njfilm",
   "title": "New Jersey film office: Safety Bulletin 1, Firearms (2003)",
   "url": "https://www.nj.gov/njfilm/assets/pdf/SAFETY-BULLETIN-01-FIREARMS.pdf"
  },
  {
-  "n": 250,
+  "n": 256,
   "key": "lit-roch",
   "title": "University of Rochester: Theatrical Weapons Policies and Safety Procedures",
   "url": "https://www.sas.rochester.edu/theatre/assets/downloads/production-resources/uritp-weapons-safety.s24.pdf"
  },
  {
-  "n": 251,
+  "n": 257,
   "key": "lit-deseret",
   "title": "Deseret News: Origin of greenroom unknown (1990)",
   "url": "https://www.deseret.com/1990/11/23/18892769/plausible-explanations-abound-but-origin-of-greenroom-unknown/"
  },
  {
-  "n": 252,
+  "n": 258,
   "key": "lit-www",
   "title": "World Wide Words: Green room",
   "url": "https://www.worldwidewords.org/indexes/qa-gre2.html"
  },
  {
-  "n": 253,
+  "n": 259,
   "key": "lit-wordorigins",
   "title": "Wordorigins: green room (2020)",
   "url": "https://wordorigins.org/big-list-entries/green-room"
  },
  {
-  "n": 254,
+  "n": 260,
   "key": "lit-tcgreen",
   "title": "Theatrecrafts: Why's it called a Green Room?",
   "url": "https://www.theatrecrafts.com/pages/?p=1189"
  },
  {
-  "n": 255,
+  "n": 261,
   "key": "lit-mw",
   "title": "Merriam-Webster: greenroom",
   "url": "https://www.merriam-webster.com/dictionary/green%20room"
  },
  {
-  "n": 256,
+  "n": 262,
   "key": "lit-pepys",
   "title": "The Diary of Samuel Pepys: encyclopedia annotations on the green room",
   "url": "https://www.pepysdiary.com/encyclopedia/10481/"
  },
  {
-  "n": 257,
+  "n": 263,
   "key": "lit-ucl",
   "title": "UCL Culture: Why is a green room so called? (2017)",
   "url": "https://www.ucl.ac.uk/culture/news/why-green-room-so-called"
  },
  {
-  "n": 258,
+  "n": 264,
   "key": "lit-aactdark",
   "title": "American Association of Community Theatre: Theatre Terms, D",
   "url": "https://aact.org/terms?page=15"
  },
  {
-  "n": 259,
+  "n": 265,
   "key": "lit-bww24",
   "title": "BroadwayWorld: Broadway League Steps Back from Light Dimming Announcements (2024)",
   "url": "https://broadwayworld.com/article/Broadway-League-Steps-Back-from-Light-Dimming-Announcements-Following-Backlash-20241104"
  },
  {
-  "n": 260,
+  "n": 266,
   "key": "lit-yahoo",
   "title": "Yahoo Lifestyle: Broadway League Stepping Away From Light-Dimming Announcements (2024)",
   "url": "https://au.lifestyle.yahoo.com/broadway-league-stepping-away-light-220427924.html"
  },
  {
-  "n": 261,
+  "n": 267,
   "key": "lit-pbdim",
   "title": "Playbill: Ask Playbill.com: The Dimming of Broadway's Lights (2010)",
   "url": "https://playbill.com/article/ask-playbillcom-the-dimming-of-broadways-lights-com-171662"
  },
  {
-  "n": 262,
+  "n": 268,
   "key": "lit-rivers",
   "title": "CBS News: Broadway League backs down, agrees to honor Joan Rivers",
   "url": "https://www.cbsnews.com/news/joan-rivers-will-be-honored-by-broadway/"
  },
  {
-  "n": 263,
+  "n": 269,
   "key": "lit-battle",
   "title": "Playbill: All Broadway Theatres Will Dim Marquees for Hinton Battle (2024)",
   "url": "https://playbill.com/article/update-all-broadway-theatres-will-dim-marquees-for-hinton-battle-following-outcry"
  },
  {
-  "n": 264,
+  "n": 270,
   "key": "lit-abc",
   "title": "ABC News: All of Broadway's theater lights will dim for Gavin Creel (2024)",
   "url": "https://abcnews.go.com/Entertainment/wireStory/broadways-theater-lights-dim-actor-gavin-creel-after-114658495"
  },
  {
-  "n": 265,
+  "n": 271,
   "key": "lit-soltsmith",
   "title": "Official London Theatre: West End to dim their lights for Dame Maggie Smith (2024)",
   "url": "https://officiallondontheatre.com/news/west-end-dim-lights-following-passing-dame-maggie-smith/"
  },
  {
-  "n": 266,
+  "n": 272,
   "key": "lit-soltplow",
   "title": "Society of London Theatre: Dimming the lights for Dame Joan Plowright (2025)",
   "url": "https://solt.co.uk/dimming-the-lights-for-dame-joan-plowright"
  },
  {
-  "n": 267,
+  "n": 273,
   "key": "lit-soltelliott",
   "title": "Society of London Theatre: Dimming The Lights For Paul Elliott",
   "url": "https://solt.co.uk/tribute-to-paul-elliott/"
  },
  {
-  "n": 268,
+  "n": 274,
   "key": "lit-uktheatre",
   "title": "UK Theatre: Theatres across UK to dim their lights for Dame Maggie Smith (2024)",
   "url": "https://uktheatre.org/?p=15319"
  },
  {
-  "n": 269,
+  "n": 275,
   "key": "lit-ltd",
   "title": "London Theatre Direct: West End Theatre Through the Ages",
   "url": "https://www.londontheatredirect.com/news/west-end-theatre-through-the-ages-from-the-plague-to-covid-19/amp"
  },
  {
-  "n": 270,
+  "n": 276,
   "key": "lit-windmill",
   "title": "Wikipedia: Windmill Theatre",
   "url": "https://en.wikipedia.org/wiki/Paramount_City"
  },
  {
-  "n": 271,
+  "n": 277,
   "key": "lit-blitz",
   "title": "Blitzwalkers: They never closed (well not for long anyway) (2011)",
   "url": "https://blitzwalkers.blogspot.com/2011/03"
  },
  {
-  "n": 272,
+  "n": 278,
   "key": "lit-tandf",
   "title": "Taylor & Francis: chapter on London theatres in wartime",
   "url": "https://www.taylorfrancis.com/books/9780429463679/chapters/10.4324/9780429463679-62"
  },
  {
-  "n": 273,
+  "n": 279,
   "key": "lit-nyt",
   "title": "The New York Times: 'Gotham Refuses to Get Scared': In 1918, Theaters Stayed Open (2020)",
   "url": "https://www.nytimes.com/2020/07/14/theater/spanish-flu-1918-new-york-theater.html"
  },
  {
-  "n": 274,
+  "n": 280,
   "key": "lit-aimone",
   "title": "Public Health Reports: The 1918 Influenza Epidemic in New York City (2010)",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2862336"
  },
  {
-  "n": 275,
+  "n": 281,
   "key": "lit-sltrib",
   "title": "The Salt Lake Tribune: Voices from Theater in the 1918 Flu Pandemic (2020)",
   "url": "https://sltrib.com/opinion/commentary/2020/05/21/elizabeth-t-craft-voices"
  },
  {
-  "n": 276,
+  "n": 282,
   "key": "lit-histcom",
   "title": "History.com: Broadway goes dark due to COVID-19 pandemic (2021)",
   "url": "https://www.history.com/this-day-in-history/march-12/broadway-goes-dark-covid19-pandemic"
  },
  {
-  "n": 277,
+  "n": 283,
   "key": "lit-npr21",
   "title": "NPR: 3 Of The Biggest Broadway Shows Reopen With COVID Rules (2021)",
   "url": "https://www.npr.org/2021/09/14/1037194157/3-big-broadway-shows-reopen-with-covid-rules"
  },
  {
-  "n": 278,
+  "n": 284,
   "key": "lit-ctv",
   "title": "CTV News: Broadway's back, musicals returning after 18-month shutdown (2021)",
   "url": "https://www.ctvnews.ca/mobile/entertainment/broadway-s-back-musicals-returning-to-the-stage-after-18-month-shutdown-1.5573699"
  },
  {
-  "n": 279,
+  "n": 285,
   "key": "lit-abc7",
   "title": "ABC7: Broadway's back (2021)",
   "url": "https://abc7.com/post/broadway-shows-2021-on-hamilton-tickets-wicked-musical/11019688/"
  },
  {
-  "n": 280,
+  "n": 286,
   "key": "lit-timeout",
   "title": "Time Out London: When are London's big musicals and theatre shows returning in 2021?",
   "url": "https://www.timeout.com/london/news/when-are-londons-big-musicals-and-theatre-shows-returning-in-2021-122420"
  },
  {
-  "n": 281,
+  "n": 287,
   "key": "lit-olt",
   "title": "Official London Theatre: Coronavirus information (2021)",
   "url": "https://officiallondontheatre.com/coronavirus-information/"
  },
  {
-  "n": 282,
+  "n": 288,
   "key": "lit-abtt",
   "title": "Association of British Theatre Technicians: 19th July 2021 Announcement",
   "url": "https://www.abtt.org.uk/19th-july-2021-announcement/"
  },
  {
-  "n": 283,
+  "n": 289,
   "key": "lit-bwwdark",
   "title": "BroadwayWorld: Aside from Covid, Has Broadway Ever Gone Dark? (2022)",
   "url": "https://broadwayworld.com/article/Aside-from-Covid-Has-Broadway-Ever-Gone-Dark-20220925"
  },
  {
-  "n": 284,
+  "n": 290,
   "key": "lit-mental",
   "title": "Mental Floss: Broadway shutdowns through history",
   "url": "https://www.mentalfloss.com/entertainment/theater/broadway-shutdowns-through-history"
  },
  {
-  "n": 285,
+  "n": 291,
   "key": "lit-npr07",
   "title": "NPR: Stagehand Strike Ends; Broadway Back in Business (2007)",
   "url": "https://www.npr.org/transcripts/16747731"
  },
  {
-  "n": 286,
+  "n": 292,
   "key": "lit-nprqa",
   "title": "NPR: Q&A: The Backstage Story on the Broadway Strike (2007)",
   "url": "https://www.npr.org/2007/11/14/16303154/q-a-the-backstage-story-on-the-broadway-strike"
  },
  {
-  "n": 287,
+  "n": 293,
   "key": "lit-pbclose",
   "title": "Playbill: Ask Playbill.com: Closing a Show",
   "url": "https://playbill.com/article/ask-playbillcom-closing-a-show-com-149122"
  },
  {
-  "n": 288,
+  "n": 294,
   "key": "lit-bard",
   "title": "Utah Shakespeare Festival: The Magic of Strike (2023)",
   "url": "https://www.bard.org/news/the-magic-of-strike-making-sets-vanish/"
  },
  {
-  "n": 289,
+  "n": 295,
   "key": "lit-scu7",
   "title": "Santa Clara University: An Amateur Guide to Stage Management, strike",
   "url": "https://webpages.scu.edu/ftp/SFetter/sm07.html"
  },
  {
-  "n": 290,
+  "n": 296,
   "key": "lit-bga",
   "title": "Broadway Green Alliance: A Quick Guide to Closing Greener",
   "url": "https://static1.squarespace.com/static/5af08f2ae2ccd1af68cb78bf/t/5ec329f749f63d22c6304992/1589848568083/A+Guide+to+Closing+Greener.pdf"
  },
  {
-  "n": 291,
+  "n": 297,
   "key": "lit-tcg",
   "title": "Theatrecrafts: Glossary of Technical Theatre Terms, administration",
   "url": "https://theatrecrafts.com/pages/?p=1008"

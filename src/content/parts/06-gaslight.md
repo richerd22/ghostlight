@@ -23,14 +23,14 @@ What it did to buildings is in [the chapter on fires](/fires/), and the iron ans
 | Dipped candles | A wick in wax | Dripped on everyone, needed constant trimming[^gho-wpstage] |
 | Argand lamp | Oil, with air fed up the middle[^gho-tsurvey] | Out-shone by limelight[^gho-tsurvey] |
 | Gas jets | Gas, at an open flame[^gho-vamweb] | Costumes caught on them[^gho-vamweb] |
-| Limelight | Oxygen and hydrogen, aimed at quicklime[^gho-wplime] | One attendant for every lamp[^gho-hist] |
+| Limelight | Oxygen and hydrogen, aimed at quicklime[^gho-apslime] | One attendant for every lamp[^gho-hist] |
 | Swan lamps | Nothing, a filament glowed | The Savoy's first generator was too small[^gho-grims] |
 
 ### How did limelight work?
 
-You aim a flame of oxygen and hydrogen at a cylinder of quicklime, and the lime gives off an intense white light.[^gho-wplime] Quicklime is calcium oxide, and no fruit is involved.[^gho-hist] It can take the heat because it does not melt until about 2,570 degrees Celsius.[^gho-ansilime]
+You aim a flame of oxygen and hydrogen at a cylinder of quicklime, and the lime gives off an intense white light.[^gho-apslime] Quicklime is calcium oxide, and no fruit is involved.[^gho-hist] It can take the heat because it does not melt until about 2,570 degrees Celsius.[^gho-ansilime]
 
-Credit is shared out. Goldsworthy Gurney, an English inventor, found the effect in the 1820s using a blowpipe usually credited to the American chemist Robert Hare.[^gho-wplime] Thomas Drummond, a military engineer from Scotland, saw Michael Faraday demonstrate it in 1825 and realized it would help surveyors.[^gho-wplime] He put one on a mountaintop near Belfast, and it was seen in Donegal, 66 miles away.[^gho-engines] That is why it was also called the Drummond light.[^gho-wplime]
+Credit is shared out. Goldsworthy Gurney, an English inventor, found the effect in the 1820s using a blowpipe usually credited to the American chemist Robert Hare.[^gho-wplime] Thomas Drummond, a military engineer from Scotland, saw Michael Faraday demonstrate it in 1825 and realized it would help surveyors.[^gho-apslime] He put one on a mountaintop near Belfast, and it was seen in Donegal, 66 miles away.[^gho-engines] That is why it was also called the Drummond light.[^gho-apslime]
 
 ### When was limelight first used in a theater?
 
@@ -44,7 +44,7 @@ Clara Webster and Emma Livry are the two most often named, and there were many o
 
 **Clara Webster** was the English dancer thought most likely to rival the foreign stars. During *The Revolt of the Harem* at Drury Lane in 1844, her skirts caught on an open gas jet. She died three days later.[^gho-vamweb] The next year *The Broadway Journal* ran an article on her death under the title "Barbarities of the Theater."[^gho-jos]
 
-**Emma Livry** was 20 and a protégée of Marie Taglioni. On November 15, 1862, she was rehearsing the part of Fenella in Auber's opera *La muette de Portici* in Paris when her costume caught. She lived for eight months and died on July 26, 1863.[^gho-livry]
+**Emma Livry** was 20 and a protégée of Marie Taglioni. On November 15, 1862, she was rehearsing the part of Fenella in Auber's opera *La muette de Portici* in Paris when her costume caught. She lived for eight months and died on July 26, 1863.[^gho-vamlivry][^gho-livry]
 
 How it caught depends on who is telling it. In one version she shook out her skirts as she made her second-act entrance. In another she lifted the tulle to sit down without crushing it.[^gho-livry][^gho-pdr] What was left of the costume is kept at the library and museum of the Paris Opera.[^gho-blaze]
 
@@ -58,9 +58,9 @@ It is easy to read that as vanity. The costume was also the job: a dancer hired 
 
 ### What was the first theater lit by electricity?
 
-The Savoy in London, which opened on October 10, 1881, is usually called the first public building in the world lit entirely by electricity.[^gho-wpsavoy] The usual claim needs a footnote of its own. *The Times* had announced the opening for the Thursday before, and warned that the lighting was an experiment that might succeed or fail.[^gho-times3]
+The Savoy in London, which opened on October 10, 1881, is usually called the first public building in the world lit entirely by electricity.[^gho-tcsavoy] The usual claim needs a footnote of its own. *The Times* had announced the opening for the Thursday before, and warned that the lighting was an experiment that might succeed or fail.[^gho-times3]
 
-It did a bit of both. Joseph Swan supplied the lamps, about 1,200 in most accounts and 1,158 in a more exacting one.[^gho-wpsavoy][^gho-lights] The generator, rated at 120 horsepower, could not run them all.[^gho-grims] On the first night the audience walked into a house lit by gas, and some suspected they had been had.[^gho-tabs] The electric light went on in the auditorium, and the stage stayed on gas.[^gho-timesdec]
+It did a bit of both. Joseph Swan supplied the lamps, about 1,200 in most accounts and 1,158 in a more exacting one.[^gho-grims][^gho-lights] The generator, rated at 120 horsepower, could not run them all.[^gho-grims] On the first night the audience walked into a house lit by gas, and some suspected they had been had.[^gho-tabs] The electric light went on in the auditorium, and the stage stayed on gas.[^gho-timesdec]
 
 The stage followed at a matinee of *Patience* on December 28. Richard D'Oyly Carte, the manager, came out and wrapped one of the glowing lamps in highly flammable muslin to show the audience how safe it was.[^gho-timesdec] Considering what muslin had been doing near stage lights for nearly forty years, it was a pointed choice of fabric.
 

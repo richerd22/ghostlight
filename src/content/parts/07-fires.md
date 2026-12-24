@@ -58,17 +58,17 @@ The coroner's inquiry was hard on the managers, Sheridan Shook and A. M. Palmer,
 
 Gas, lit clumsily. On December 8, 1881, at about 7 pm, at a performance of Offenbach's *Tales of Hoffmann*, the ignition system for the stage lamps failed on the first try, and the gas that had already escaped blew up on the second.[^fir-ringwiki] Gerhard's version, from the 1890s, blames an alcohol torch used to light the border lamps.[^fir-gerhard]
 
-After that, the failures lined up. The emergency oil lamps were not burning, because to save money they were only filled ahead of inspections.[^fir-ringwiki] The emergency exits opened inward.[^fir-ringwiki] The theater had an iron curtain worked from up in the rigging loft, and in the event it could not be lowered.[^fir-gerhard] Police turned rescuers away in the belief that everyone was out.[^fir-ringwiki]
+After that, the failures lined up. The emergency oil lamps were not burning, because to save money they were only filled ahead of inspections.[^fir-ringwiki] The doors opened inward.[^fir-crowds] The theater had an iron curtain worked from up in the rigging loft, and in the event it could not be lowered.[^fir-gerhard] Police turned rescuers away in the belief that everyone was out.[^fir-ringwiki]
 
-The official count was 384 dead. Gerhard put it at 450 or more.[^fir-ringwiki][^fir-gerhard] The director, Franz von Jauner, was sentenced to prison and released early by imperial decree.[^fir-ringwiki] Austria made [safety curtains](/curtain/) and fireproofed scenery compulsory, and large theaters had to employ a uniformed guard who stays until the last spectator has left.[^fir-ringwiki]
+The official count was 384 dead.[^fir-crowds] Gerhard put it at 450 or more,[^fir-gerhard] and History says at least 620.[^fir-histvienna] The director, Franz von Jauner, was sentenced to prison and released early by imperial decree.[^fir-ringwiki] Austria made [safety curtains](/curtain/) and fireproofed scenery compulsory, and large theaters had to employ a uniformed guard who stays until the last spectator has left.[^fir-ringwiki]
 
 ### What was Britain's worst theater fire?
 
-The Theatre Royal in Exeter, on September 5, 1887, which killed 186 people.[^fir-exwiki][^fir-exmem] The building was about a year old and had replaced one that burned in 1885.[^fir-exwiki] A gauze lowered from above touched a gas jet during the fourth act of *The Romany Rye*.[^fir-exwiki]
+The Theatre Royal in Exeter, on September 5, 1887, which killed 186 people.[^fir-fia][^fir-exmem] The building was about a year old and had replaced one that burned in 1885.[^fir-exwiki] A gauze lowered from above touched a gas jet during the fourth act of *The Romany Rye*.[^fir-exwiki]
 
-The gallery had one way out, a stone staircase with four right-angled turns. A pay box at the top was knocked down in the first rush, came to rest at the first corner, and tripped the people behind.[^fir-exwiki] Of the dead, 118 could not be identified.[^fir-exwiki]
+The gallery had one way out, a stone staircase in the corner, five feet wide, that kept turning.[^fir-spectator] A pay box at the top was knocked down in the first rush, came to rest at the first corner, and tripped the people behind.[^fir-exwiki] Of the dead, 118 could not be identified.[^fir-exwiki]
 
-Captain Eyre Massey Shaw, head of London's fire brigade, reported a string of serious defects in the building, and faulted the magistrates who had licensed it as well as the architect.[^fir-exwiki] The day after the fire, the House of Commons was told that the Home Office had no power to inspect theaters outside London.[^fir-hansard] The inquest's verdict was accidental death.[^fir-exwiki]
+Captain Eyre Massey Shaw, head of London's fire brigade, reported a string of serious defects in the building,[^fir-graces] and faulted the magistrates who had licensed it as well as the architect.[^fir-exwiki] The day after the fire, the House of Commons was told that the Home Office had no power to inspect theaters outside London.[^fir-hansard] The inquest's verdict was accidental death.[^fir-exwiki]
 
 ### What was the deadliest theater fire in history?
 

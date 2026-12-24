@@ -4,9 +4,9 @@
 
 ### What is a ghost light?
 
-A ghost light is a single light left on, usually at center stage, when everybody has gone home. The standard model is an exposed bulb in a wire cage on top of a portable stand.[^lit-wiki] The Straz Center puts its lights downstage center, and there the last person out switches one on and the first person in switches it off.[^lit-straz]
+A ghost light is a single light left on, usually at center stage, when everybody has gone home. The standard model is an exposed bulb in a wire cage on top of a portable stand.[^lit-backstage][^lit-wiki] The Straz Center puts its lights downstage center, and there the last person out switches one on and the first person in switches it off.[^lit-straz]
 
-Some people call it the equity light or equity lamp, after the American actors' union.[^lit-wiki] That name has caused a lot of trouble, which is dealt with below.
+Some people call it the equity light or equity lamp, after the American actors' union.[^lit-backstage] That name has caused a lot of trouble, which is dealt with below.
 
 The words have a second meaning for electricians. When a dimmer has not been set properly and a stage light glows faintly after it should be out, that leak is also called ghost light.[^lit-aact]
 
