@@ -1,0 +1,91 @@
+{
+ "name": "The Ghost Light",
+ "titles": {
+  "calls": "Backstage words: half hour, prompt corner, the green room",
+  "curtain": "The theater safety curtain: how it works and if it is the law",
+  "dark": "What it means when a theater goes dark",
+  "fires": "Why theaters kept burning down",
+  "gaslight": "Stage lighting before electricity: gas and limelight",
+  "ghosts": "Haunted theaters: Drury Lane, the Belasco and more",
+  "iroquois": "The Iroquois Theatre fire of 1903",
+  "luck": "Why actors say \"break a leg\"",
+  "macbeth": "The Macbeth curse: where it comes from",
+  "rigging": "Fly systems, trapdoors and stage accidents",
+  "rules": "Theater superstitions: whistling, blue, peacocks, mirrors",
+  "ghostlight": "What a ghost light is, and why theaters leave one on"
+ },
+ "noticed": [
+  [
+   "One bulb, empty stage",
+   "/ghostlight/#what-is-the-ghost-light-actually-for"
+  ],
+  [
+   "I said the name of the play",
+   "/macbeth/#what-happens-if-you-say-macbeth-in-a-theater"
+  ],
+  [
+   "Don't whistle",
+   "/rules/#why-is-it-bad-luck-to-whistle-in-a-theater"
+  ],
+  [
+   "A wall came down at intermission",
+   "/curtain/#why-is-the-safety-curtain-lowered-during-the-interval"
+  ],
+  [
+   "It isn't green",
+   "/calls/#why-is-it-called-the-green-room"
+  ],
+  [
+   "Everything backstage is blue",
+   "/calls/#why-are-backstage-lights-blue"
+  ],
+  [
+   "Someone yelled 'heads!'",
+   "/calls/#what-does-heads-mean-in-a-theater"
+  ],
+  [
+   "They keep two seats empty",
+   "/ghosts/#do-theaters-really-keep-seats-empty-for-ghosts"
+  ],
+  [
+   "Broadway turned its lights off",
+   "/dark/#who-decides-when-broadway-dims-its-lights"
+  ],
+  [
+   "Merde, she said, and hugged me",
+   "/luck/#why-do-dancers-say-merde"
+  ],
+  [
+   "Her dress caught the footlights",
+   "/gaslight/#which-ballet-dancers-died-in-gaslight-fires"
+  ],
+  [
+   "The rehearsal was a disaster. Good!",
+   "/rules/#does-a-bad-dress-rehearsal-mean-a-good-opening-night"
+  ]
+ ],
+ "headings": {
+  "fires": {
+   "do-theaters-still-burn-like-that": "Do theaters still burn down?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "fires": [
+   {
+    "at": "do-theaters-still-burn-like-that",
+    "name": "The Finale",
+    "url": "https://finale.cold.fyi/nightclubs/#what-happened-at-the-station-nightclub-fire",
+    "text": "What happened at The Station nightclub fire?"
+   }
+  ],
+  "gaslight": [
+   {
+    "at": "how-did-limelight-work",
+    "name": "The Screen",
+    "url": "https://screen.cold.fyi/history/#who-invented-the-magic-lantern",
+    "text": "Who invented the magic lantern?"
+   }
+  ]
+ }
+}
